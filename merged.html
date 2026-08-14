@@ -1,0 +1,7539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SIT Nagpur — Rankings, News &amp; Newsletter</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;850;900;950&display=swap" rel="stylesheet">
+
+<style>
+
+/* =========================================================
+   COMBINED PAGE — SHARED BASE RESET
+========================================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #fff;
+    color: #111;
+    font-family: Inter, "Segoe UI", Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+}
+
+
+/* =========================================================
+   COMBINED PAGE — TOP NAVIGATION
+   (added when merging the three sections into one page)
+========================================================= */
+
+.sit-topnav {
+    position: sticky;
+    top: 0;
+    z-index: 500;
+    width: 100%;
+    background: rgba(255,255,255,.85);
+    backdrop-filter: blur(14px) saturate(160%);
+    -webkit-backdrop-filter: blur(14px) saturate(160%);
+    border-bottom: 1px solid rgba(17,17,17,.08);
+}
+
+.sit-topnav-inner {
+    width: min(1600px, 94%);
+    margin: 0 auto;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.sit-topnav-brand {
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 2.5px;
+    color: #111;
+}
+
+.sit-topnav-links {
+    display: flex;
+    gap: 28px;
+}
+
+.sit-topnav-links a {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #6b7076;
+    position: relative;
+    padding: 4px 0;
+    transition: color .25s ease;
+}
+
+.sit-topnav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 0%;
+    height: 2px;
+    background: #e5232a;
+    transition: width .25s ease;
+}
+
+.sit-topnav-links a:hover {
+    color: #111;
+}
+
+.sit-topnav-links a:hover::after {
+    width: 100%;
+}
+
+@media (max-width: 650px) {
+    .sit-topnav-inner {
+        height: 50px;
+    }
+    .sit-topnav-brand {
+        font-size: 10px;
+        letter-spacing: 1.8px;
+    }
+    .sit-topnav-links {
+        gap: 16px;
+    }
+    .sit-topnav-links a {
+        font-size: 9px;
+    }
+}
+
+
+/* =========================================================
+   SECTION 1 — RANKINGS (from ranking.html)
+========================================================= */
+
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body{
+    font-family:Inter,Arial,sans-serif;
+    background:#fff;
+    color:#111;
+    overflow-x:hidden;
+}
+
+
+/* =========================================================
+   SECTION
+========================================================= */
+
+.sit-rankings{
+
+    --red:#e5232a;
+    --black:#111;
+    --blue:#1671b8;
+
+    position:relative;
+
+    width:100%;
+
+    padding:
+        48px 3.5vw 70px;
+
+    overflow:hidden;
+
+    background:
+
+        radial-gradient(
+            circle at 50% 45%,
+            rgba(229,35,42,.035),
+            transparent 30%
+        ),
+
+        #fff;
+
+}
+
+
+/* subtle grid */
+
+.sit-rankings::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    pointer-events:none;
+
+    background-image:
+
+        linear-gradient(
+            rgba(0,0,0,.018) 1px,
+            transparent 1px
+        ),
+
+        linear-gradient(
+            90deg,
+            rgba(0,0,0,.018) 1px,
+            transparent 1px
+        );
+
+    background-size:70px 70px;
+
+}
+
+
+/* =========================================================
+   CONTAINER
+========================================================= */
+
+.ranking-container{
+
+    position:relative;
+
+    z-index:2;
+
+    width:min(
+        1600px,
+        100%
+    );
+
+    margin:auto;
+
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.ranking-head{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding-bottom:17px;
+
+    border-bottom:
+        1px solid #e6e9ec;
+
+}
+
+.brand{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    font-size:11px;
+
+    font-weight:850;
+
+    letter-spacing:3px;
+
+}
+
+.brand-line{
+
+    width:43px;
+
+    height:3px;
+
+    background:
+        var(--red);
+
+}
+
+.live{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:9px;
+
+    color:#9aa0a6;
+
+    font-size:8px;
+
+    letter-spacing:1.5px;
+
+    text-transform:uppercase;
+
+}
+
+.live-dot{
+
+    width:7px;
+
+    height:7px;
+
+    border-radius:50%;
+
+    background:
+        var(--red);
+
+    box-shadow:
+        0 0 0 7px
+        rgba(229,35,42,.08);
+
+}
+
+
+/* =========================================================
+   IMAGE RANKING RAIL
+========================================================= */
+
+.logo-rail{
+
+    position:relative;
+
+    margin-top:14px;
+
+    overflow:hidden;
+
+    border-bottom:
+        1px solid #e6e9ec;
+
+    padding:
+        9px 0 15px;
+
+}
+
+
+/* fade edges */
+
+.logo-rail::before,
+.logo-rail::after{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+    bottom:0;
+
+    width:130px;
+
+    z-index:20;
+
+    pointer-events:none;
+
+}
+
+.logo-rail::before{
+
+    left:0;
+
+    background:
+        linear-gradient(
+            90deg,
+            #fff 5%,
+            rgba(255,255,255,.85),
+            transparent
+        );
+
+}
+
+.logo-rail::after{
+
+    right:0;
+
+    background:
+        linear-gradient(
+            270deg,
+            #fff 5%,
+            rgba(255,255,255,.85),
+            transparent
+        );
+
+}
+
+
+/* =========================================================
+   CONTINUOUS TRACK
+========================================================= */
+
+.logo-track{
+
+    display:flex;
+
+    width:max-content;
+
+    gap:14px;
+
+    animation:
+        logoMove
+        38s
+        linear
+        infinite;
+
+    will-change:
+        transform;
+
+}
+
+
+/*
+   IMPORTANT:
+   This is continuous movement.
+   No snapping between slides.
+*/
+
+@keyframes logoMove{
+
+    from{
+        transform:
+            translateX(0);
+    }
+
+    to{
+        transform:
+            translateX(-50%);
+    }
+
+}
+
+
+/* pause */
+
+.logo-rail:hover
+.logo-track{
+
+    animation-play-state:
+        paused;
+
+}
+
+
+/* =========================================================
+   LOGO CARD
+========================================================= */
+
+.logo-link{
+
+    position:relative;
+
+    flex-shrink:0;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    width:190px;
+
+    height:92px;
+
+    padding:16px 22px;
+
+    border:
+        1px solid
+        #e4e8eb;
+
+    border-radius:17px;
+
+    background:
+        rgba(255,255,255,.92);
+
+    text-decoration:none;
+
+    overflow:hidden;
+
+    transition:
+        .35s
+        cubic-bezier(.2,.8,.2,1);
+
+}
+
+
+/* red light */
+
+.logo-link::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:90px;
+
+    height:90px;
+
+    left:-35px;
+
+    top:-45px;
+
+    border-radius:50%;
+
+    background:
+        rgba(229,35,42,.08);
+
+    filter:
+        blur(20px);
+
+    transition:
+        .4s ease;
+
+}
+
+
+/* bottom line */
+
+.logo-link::after{
+
+    content:"";
+
+    position:absolute;
+
+    bottom:0;
+
+    left:0;
+
+    width:0;
+
+    height:2px;
+
+    background:
+        var(--red);
+
+    transition:
+        .4s ease;
+
+}
+
+
+.logo-link:hover{
+
+    transform:
+        translateY(-6px)
+        scale(1.035);
+
+    border-color:
+        rgba(229,35,42,.28);
+
+    box-shadow:
+        0 16px 35px
+        rgba(0,0,0,.08);
+
+}
+
+.logo-link:hover::before{
+
+    transform:
+        scale(2.1);
+
+}
+
+.logo-link:hover::after{
+
+    width:100%;
+
+}
+
+
+/* actual logos */
+
+.logo-link img{
+
+    max-width:100%;
+
+    max-height:58px;
+
+    width:auto;
+
+    object-fit:contain;
+
+    filter:
+        grayscale(.05);
+
+    transition:
+        .4s ease;
+
+}
+
+.logo-link:hover img{
+
+    transform:
+        scale(1.08);
+
+}
+
+
+/* =========================================================
+   TITLE
+========================================================= */
+
+.ranking-heading{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:flex-end;
+
+    margin:
+        39px 0 25px;
+
+}
+
+.ranking-heading h1{
+
+    font-size:
+        clamp(
+            50px,
+            5vw,
+            76px
+        );
+
+    line-height:.85;
+
+    letter-spacing:-5px;
+
+    font-weight:900;
+
+}
+
+.ranking-heading h1 span{
+
+    color:
+        var(--red);
+
+}
+
+.heading-line{
+
+    width:52px;
+
+    height:3px;
+
+    margin-top:16px;
+
+    background:
+        var(--red);
+
+}
+
+.heading-copy{
+
+    width:340px;
+
+    color:#8c939a;
+
+    font-size:10px;
+
+    line-height:1.7;
+
+    text-align:right;
+
+}
+
+
+/* =========================================================
+   MAIN PANEL
+========================================================= */
+
+.ranking-panel{
+
+    display:grid;
+
+    grid-template-columns:
+        minmax(0,1fr)
+        350px;
+
+    min-height:490px;
+
+    border:
+        1px solid #e2e6e9;
+
+    border-radius:
+        25px;
+
+    overflow:hidden;
+
+    background:
+        rgba(255,255,255,.92);
+
+    box-shadow:
+        0 25px 75px
+        rgba(20,30,40,.065);
+
+}
+
+
+/* =========================================================
+   VISUAL
+========================================================= */
+
+.visual{
+
+    position:relative;
+
+    min-height:490px;
+
+    overflow:hidden;
+
+    background:
+
+        radial-gradient(
+            circle at 50% 50%,
+            rgba(22,113,184,.045),
+            transparent 32%
+        );
+
+}
+
+
+/* =========================================================
+   VISUAL HEADER
+========================================================= */
+
+.visual-label{
+
+    position:absolute;
+
+    left:32px;
+
+    top:27px;
+
+    z-index:30;
+
+}
+
+.visual-label small{
+
+    display:block;
+
+    color:
+        var(--red);
+
+    font-size:8px;
+
+    font-weight:900;
+
+    letter-spacing:2.7px;
+
+}
+
+.visual-label strong{
+
+    display:block;
+
+    margin-top:6px;
+
+    font-size:14px;
+
+}
+
+
+/* =========================================================
+   GLOBAL + INDIA
+========================================================= */
+
+.world-map{
+
+    position:absolute;
+
+    left:50%;
+
+    top:49%;
+
+    transform:
+        translate(-50%,-50%);
+
+    width:680px;
+
+    height:350px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:35px;
+
+}
+
+
+/* =========================================================
+   GLOBAL GLOBE
+========================================================= */
+
+.globe-wrap{
+
+    position:relative;
+
+    width:230px;
+
+    height:230px;
+
+    flex-shrink:0;
+
+}
+
+.globe{
+
+    position:absolute;
+
+    inset:0;
+
+    border-radius:50%;
+
+    background:
+
+        radial-gradient(
+            circle at 35% 30%,
+            #ffffff,
+            #f4f7f9 58%,
+            #e8edf1
+        );
+
+    border:
+        1px solid
+        #dce2e7;
+
+    box-shadow:
+
+        inset
+        -25px -20px 50px
+        rgba(23,108,174,.09),
+
+        0 25px 60px
+        rgba(0,0,0,.08);
+
+    overflow:hidden;
+
+}
+
+
+/* longitude */
+
+.globe::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:8% 27%;
+
+    border-left:
+        1px solid
+        rgba(23,108,174,.14);
+
+    border-right:
+        1px solid
+        rgba(23,108,174,.14);
+
+    border-radius:50%;
+
+    box-shadow:
+
+        -30px 0 0 -29px
+        rgba(23,108,174,.13),
+
+        30px 0 0 -29px
+        rgba(23,108,174,.13);
+
+}
+
+
+/* latitude */
+
+.globe::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:8%;
+    right:8%;
+
+    top:35%;
+
+    height:30%;
+
+    border-top:
+        1px solid
+        rgba(23,108,174,.13);
+
+    border-bottom:
+        1px solid
+        rgba(23,108,174,.13);
+
+    border-radius:50%;
+
+}
+
+
+/* orbit around globe */
+
+.globe-orbit{
+
+    position:absolute;
+
+    inset:-15px;
+
+    border:
+        1px dashed
+        rgba(229,35,42,.25);
+
+    border-radius:50%;
+
+    animation:
+        globeSpin
+        18s
+        linear
+        infinite;
+
+}
+
+@keyframes globeSpin{
+
+    to{
+        transform:
+            rotate(360deg);
+    }
+
+}
+
+
+/* global beacon */
+
+.global-beacon{
+
+    position:absolute;
+
+    width:10px;
+    height:10px;
+
+    left:54%;
+    top:39%;
+
+    border-radius:50%;
+
+    background:
+        var(--red);
+
+    box-shadow:
+        0 0 0 5px
+        rgba(229,35,42,.12),
+
+        0 0 20px
+        rgba(229,35,42,.45);
+
+    z-index:10;
+
+}
+
+
+/* =========================================================
+   INDIA MAP
+========================================================= */
+
+.india-wrap{
+
+    position:relative;
+
+    width:270px;
+
+    height:320px;
+
+    flex-shrink:0;
+
+}
+
+.india{
+
+    position:absolute;
+
+    width:220px;
+
+    height:auto;
+
+    left:50%;
+
+    top:50%;
+
+    transform:
+        translate(-50%,-50%);
+
+    filter:
+        grayscale(1)
+        contrast(.95);
+
+    opacity:.92;
+
+    mix-blend-mode:multiply;
+
+}
+
+
+/* India red glow */
+
+.india-glow{
+
+    position:absolute;
+
+    width:130px;
+
+    height:130px;
+
+    left:48%;
+
+    top:53%;
+
+    transform:
+        translate(-50%,-50%);
+
+    border-radius:50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(229,35,42,.22),
+            transparent 68%
+        );
+
+    filter:
+        blur(15px);
+
+    animation:
+        indiaGlow
+        4s
+        ease-in-out
+        infinite;
+
+}
+
+@keyframes indiaGlow{
+
+    50%{
+        transform:
+            translate(-50%,-50%)
+            scale(1.3);
+
+        opacity:.55;
+    }
+
+}
+
+
+/* =========================================================
+   NAGPUR
+========================================================= */
+
+.nagpur{
+
+    position:absolute;
+
+    left:45%;
+
+    top:52%;
+
+    width:13px;
+
+    height:13px;
+
+    z-index:20;
+
+}
+
+.nagpur::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:-10px;
+
+    border:
+        1px solid
+        rgba(229,35,42,.5);
+
+    border-radius:50%;
+
+    animation:
+        pin
+        2s
+        infinite;
+
+}
+
+.nagpur::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+        var(--red);
+
+    border:
+        2px solid white;
+
+    border-radius:50%;
+
+    box-shadow:
+        0 0 20px
+        rgba(229,35,42,.5);
+
+}
+
+@keyframes pin{
+
+    from{
+        transform:scale(.3);
+        opacity:1;
+    }
+
+    to{
+        transform:scale(1.8);
+        opacity:0;
+    }
+
+}
+
+
+/* =========================================================
+   CENTER DIVIDER
+========================================================= */
+
+.map-divider{
+
+    width:1px;
+
+    height:180px;
+
+    background:
+        linear-gradient(
+            transparent,
+            #dfe4e8,
+            transparent
+        );
+
+}
+
+
+/* =========================================================
+   MAP LABELS
+========================================================= */
+
+.map-label{
+
+    position:absolute;
+
+    left:50%;
+
+    transform:
+        translateX(-50%);
+
+    bottom:15px;
+
+    color:#9299a0;
+
+    font-size:7px;
+
+    letter-spacing:2px;
+
+    font-weight:700;
+
+    text-transform:uppercase;
+
+    white-space:nowrap;
+
+}
+
+.global-label{
+
+    position:absolute;
+
+    left:50%;
+
+    transform:
+        translateX(-50%);
+
+    bottom:17px;
+
+    color:#9299a0;
+
+    font-size:7px;
+
+    letter-spacing:2px;
+
+    font-weight:700;
+
+    text-transform:uppercase;
+
+}
+
+
+/* =========================================================
+   RANK NUMBER
+========================================================= */
+
+.big-rank{
+
+    position:absolute;
+
+    right:43px;
+
+    top:70px;
+
+    z-index:20;
+
+    text-align:right;
+
+}
+
+.big-rank small{
+
+    color:#969da4;
+
+    font-size:7px;
+
+    letter-spacing:1.5px;
+
+    text-transform:uppercase;
+
+}
+
+.big-number{
+
+    margin-top:4px;
+
+    font-size:
+        clamp(
+            55px,
+            6vw,
+            88px
+        );
+
+    line-height:.8;
+
+    letter-spacing:-6px;
+
+    font-weight:900;
+
+}
+
+.big-number span{
+
+    color:
+        var(--red);
+
+    font-size:.35em;
+
+    letter-spacing:-1px;
+
+}
+
+
+/* =========================================================
+   STATS
+========================================================= */
+
+.stats{
+
+    position:absolute;
+
+    left:27px;
+
+    right:27px;
+
+    bottom:23px;
+
+    z-index:40;
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(3,1fr);
+
+    gap:10px;
+
+}
+
+.stat{
+
+    padding:
+        15px 17px;
+
+    min-height:83px;
+
+    border:
+        1px solid #e4e8eb;
+
+    border-radius:
+        14px;
+
+    background:
+        rgba(255,255,255,.93);
+
+    backdrop-filter:
+        blur(12px);
+
+    box-shadow:
+        0 10px 28px
+        rgba(0,0,0,.045);
+
+    transition:
+        .3s ease;
+
+}
+
+.stat:hover{
+
+    transform:
+        translateY(-4px);
+
+    box-shadow:
+        0 16px 32px
+        rgba(0,0,0,.08);
+
+}
+
+.stat strong{
+
+    display:block;
+
+    font-size:25px;
+
+    line-height:1;
+
+    font-weight:900;
+
+}
+
+.stat span{
+
+    display:block;
+
+    margin-top:8px;
+
+    color:#969da3;
+
+    font-size:7px;
+
+    letter-spacing:1px;
+
+    text-transform:uppercase;
+
+}
+
+
+/* =========================================================
+   RIGHT PANEL
+========================================================= */
+
+.selector{
+
+    position:relative;
+
+    padding:
+        27px 20px 20px;
+
+    border-left:
+        1px solid #e4e8eb;
+
+    background:
+        linear-gradient(
+            145deg,
+            #fbfcfd,
+            #f6f8f9
+        );
+
+}
+
+.selector-head{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:13px;
+
+}
+
+.selector-head span:first-child{
+
+    color:#969da3;
+
+    font-size:8px;
+
+    font-weight:850;
+
+    letter-spacing:1.6px;
+
+    text-transform:uppercase;
+
+}
+
+.year{
+
+    display:grid;
+
+    place-items:center;
+
+    min-width:50px;
+
+    height:28px;
+
+    border-radius:50px;
+
+    background:#111;
+
+    color:#fff;
+
+    font-size:8px;
+
+    font-weight:800;
+
+}
+
+.list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:4px;
+
+}
+
+.item{
+
+    position:relative;
+
+    width:100%;
+
+    padding:
+        12px;
+
+    border:0;
+
+    border-radius:11px;
+
+    background:transparent;
+
+    color:#737d86;
+
+    text-align:left;
+
+    font-size:9px;
+
+    line-height:1.45;
+
+    cursor:pointer;
+
+    transition:.25s ease;
+
+}
+
+.item:hover{
+
+    background:
+        rgba(23,108,174,.05);
+
+    color:#111;
+
+    transform:
+        translateX(4px);
+
+}
+
+.item.active{
+
+    color:white;
+
+    background:
+        #0870bb;
+
+    box-shadow:
+        0 12px 26px
+        rgba(8,112,187,.16);
+
+}
+
+.item.active::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    top:20%;
+
+    bottom:20%;
+
+    width:3px;
+
+    background:
+        var(--red);
+
+}
+
+
+/* =========================================================
+   PROGRESS
+========================================================= */
+
+.progress{
+
+    position:absolute;
+
+    left:0;
+    right:0;
+
+    bottom:0;
+
+    height:2px;
+
+    background:#e7eaec;
+
+}
+
+.progress span{
+
+    display:block;
+
+    width:0;
+
+    height:100%;
+
+    background:
+        var(--red);
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media(max-width:1050px){
+
+    .ranking-panel{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .selector{
+
+        border-left:0;
+
+        border-top:
+            1px solid #e4e8eb;
+
+    }
+
+    .list{
+
+        display:grid;
+
+        grid-template-columns:
+            repeat(2,1fr);
+
+    }
+
+}
+
+@media(max-width:700px){
+
+    .sit-rankings{
+
+        padding:
+            35px 15px 50px;
+
+    }
+
+    .heading-copy{
+
+        display:none;
+
+    }
+
+    .world-map{
+
+        transform:
+            translate(-50%,-50%)
+            scale(.72);
+
+    }
+
+    .visual{
+
+        min-height:560px;
+
+    }
+
+    .big-rank{
+
+        right:22px;
+
+        top:55px;
+
+    }
+
+    .big-number{
+
+        font-size:60px;
+
+    }
+
+    .stats{
+
+        left:12px;
+        right:12px;
+
+    }
+
+    .stat{
+
+        padding:
+            13px 10px;
+
+    }
+
+    .stat strong{
+
+        font-size:20px;
+
+    }
+
+}
+
+/* =========================================================
+   SECTION 2 — NEWS UPDATES (from news_updates.html)
+========================================================= */
+
+/* =========================================================
+   DEFAULT WEBSITE ZOOM
+   Change --site-zoom to 1.05 / 1.10 / 1.15 as desired.
+   This behaves like built-in page zoom without Ctrl +.
+========================================================= */
+
+:root {
+    --site-zoom: 1.10;
+}
+
+.news-section {
+    zoom: var(--site-zoom);
+}
+
+
+/* =========================================================
+   RESET
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #fff;
+    color: #111;
+    font-family:
+        Inter,
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    overflow-x: hidden;
+}
+
+
+/* =========================================================
+   MAIN SECTION
+========================================================= */
+
+.news-section {
+
+    position: relative;
+
+    width: 100%;
+
+    /* Tightened vertical spacing around the News Updates section */
+    min-height: 0;
+
+    padding:
+        18px 20px 12px;
+
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 50% 54%,
+            rgba(226,31,38,.065),
+            transparent 32%
+        ),
+
+        radial-gradient(
+            circle at 5% 15%,
+            rgba(226,31,38,.035),
+            transparent 25%
+        ),
+
+        #fff;
+}
+
+
+/* =========================================================
+   BACKGROUND GLOWS
+========================================================= */
+
+.bg-orb {
+
+    position: absolute;
+
+    border-radius: 50%;
+
+    pointer-events: none;
+
+    filter: blur(90px);
+}
+
+.bg-orb.one {
+
+    width: 360px;
+    height: 360px;
+
+    right: -180px;
+    top: 40px;
+
+    background:
+        rgba(226,31,38,.075);
+}
+
+.bg-orb.two {
+
+    width: 300px;
+    height: 300px;
+
+    left: -170px;
+    bottom: 100px;
+
+    background:
+        rgba(226,31,38,.05);
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.news-header {
+
+    position: relative;
+
+    z-index: 100;
+
+    width:
+        min(900px,100%);
+
+    margin:
+        0 auto;
+
+    text-align:
+        center;
+}
+
+
+.eyebrow {
+
+    display:
+        inline-flex;
+
+    align-items:
+        center;
+
+    gap:
+        11px;
+
+    margin-bottom:
+        18px;
+
+    color:
+        #e21f26;
+
+    font-size:
+        10px;
+
+    font-weight:
+        800;
+
+    letter-spacing:
+        3.5px;
+
+    text-transform:
+        uppercase;
+}
+
+
+.eyebrow::before,
+.eyebrow::after {
+
+    content:
+        "";
+
+    width:
+        30px;
+
+    height:
+        1.5px;
+
+    background:
+        #e21f26;
+}
+
+
+/* =========================================================
+   TITLE
+========================================================= */
+
+.news-title {
+
+    font-size:
+        clamp(54px,7vw,92px);
+
+    line-height:
+        .88;
+
+    font-weight:
+        900;
+
+    letter-spacing:
+        -5px;
+
+    color:
+        #111;
+}
+
+
+.news-title span {
+
+    color:
+        #e21f26;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.news-description {
+
+    width:
+        min(570px,100%);
+
+    margin:
+        23px auto 0;
+
+    color:
+        #777;
+
+    font-size:
+        14px;
+
+    line-height:
+        1.7;
+}
+
+
+/* =========================================================
+   DIVIDER
+========================================================= */
+
+.header-divider {
+
+    width:
+        60px;
+
+    height:
+        3px;
+
+    margin:
+        28px auto 0;
+
+    border-radius:
+        50px;
+
+    background:
+        #e21f26;
+}
+
+
+/* =========================================================
+   NEWS STAGE
+
+   IMPORTANT:
+   The carousel is centered INSIDE this stage.
+========================================================= */
+
+.news-stage {
+
+    position:
+        relative;
+
+    z-index:
+        5;
+
+    width:
+        100%;
+
+    max-width:
+        1500px;
+
+    height:
+        560px;
+
+    margin:
+        38px auto 0;
+
+    overflow:
+        visible;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+}
+
+
+/* =========================================================
+   STAGE GLOW
+========================================================= */
+
+.stage-glow {
+
+    position:
+        absolute;
+
+    left:
+        50%;
+
+    top:
+        52%;
+
+    width:
+        700px;
+
+    height:
+        360px;
+
+    transform:
+        translate(-50%,-50%);
+
+    border-radius:
+        50%;
+
+    background:
+        radial-gradient(
+            ellipse,
+            rgba(226,31,38,.10),
+            transparent 68%
+        );
+
+    filter:
+        blur(25px);
+
+    pointer-events:
+        none;
+}
+
+
+/* =========================================================
+   ORBIT
+========================================================= */
+
+.orbit {
+
+    position:
+        absolute;
+
+    left:
+        50%;
+
+    top:
+        52%;
+
+    width:
+        1120px;
+
+    height:
+        360px;
+
+    transform:
+        translate(-50%,-50%);
+
+    border:
+        1px solid
+        rgba(226,31,38,.075);
+
+    border-radius:
+        50%;
+
+    pointer-events:
+        none;
+}
+
+
+.orbit::after {
+
+    content:
+        "";
+
+    position:
+        absolute;
+
+    inset:
+        40px 90px;
+
+    border:
+        1px dashed
+        rgba(0,0,0,.035);
+
+    border-radius:
+        50%;
+}
+
+
+/* =========================================================
+   CAROUSEL
+
+   FULL WIDTH + EXACT CENTER
+========================================================= */
+
+.carousel {
+
+    position:
+        absolute;
+
+    left:
+        50%;
+
+    top:
+        50%;
+
+    width:
+        1px;
+
+    height:
+        1px;
+
+    transform:
+        translate(-50%,-50%);
+
+    overflow:
+        visible;
+}
+
+
+/* =========================================================
+   NEWS CARD
+========================================================= */
+
+.news-card {
+
+    position:
+        absolute;
+
+    left:
+        0;
+
+    top:
+        0;
+
+    width:
+        285px;
+
+    height:
+        400px;
+
+    margin-left:
+        -142.5px;
+
+    margin-top:
+        -200px;
+
+    overflow:
+        hidden;
+
+    border-radius:
+        24px;
+
+    background:
+        #eee;
+
+    border:
+        1px solid
+        rgba(255,255,255,.95);
+
+    box-shadow:
+        0 25px 65px
+        rgba(0,0,0,.13);
+
+    cursor:
+        pointer;
+
+    user-select:
+        none;
+
+    transform-origin:
+        center center;
+
+    will-change:
+        transform,
+        opacity,
+        filter;
+
+    transition:
+        opacity .2s ease,
+        filter .2s ease,
+        box-shadow .45s ease,
+        border-color .45s ease;
+}
+
+
+/* =========================================================
+   IMAGE
+========================================================= */
+
+.card-image {
+
+    position:
+        absolute;
+
+    inset:
+        0;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    padding:
+        18px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #ededed,
+            #fafafa
+        );
+}
+
+
+.card-image img {
+
+    width:
+        100%;
+
+    height:
+        100%;
+
+    object-fit:
+        contain;
+
+    object-position:
+        center;
+
+    pointer-events:
+        none;
+
+    transition:
+        transform .7s
+        cubic-bezier(.2,.8,.2,1);
+}
+
+
+.news-card:hover
+.card-image img {
+
+    transform:
+        scale(1.045);
+}
+
+
+/* =========================================================
+   IMAGE SHINE
+========================================================= */
+
+.card-image::after {
+
+    content:
+        "";
+
+    position:
+        absolute;
+
+    top:
+        -100%;
+
+    left:
+        -80%;
+
+    width:
+        50%;
+
+    height:
+        300%;
+
+    transform:
+        rotate(20deg);
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(255,255,255,.35),
+            transparent
+        );
+
+    opacity:
+        0;
+
+    transition:
+        left .8s ease,
+        opacity .4s ease;
+
+    pointer-events:
+        none;
+}
+
+
+.news-card:hover
+.card-image::after {
+
+    left:
+        130%;
+
+    opacity:
+        1;
+}
+
+
+/* =========================================================
+   GLASS CARD INFORMATION
+========================================================= */
+
+.card-info {
+
+    position:
+        absolute;
+
+    left:
+        12px;
+
+    right:
+        12px;
+
+    bottom:
+        12px;
+
+    min-height:
+        135px;
+
+    padding:
+        17px 18px;
+
+    border-radius:
+        19px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(12,12,12,.90),
+            rgba(28,28,28,.64)
+        );
+
+    border:
+        1px solid
+        rgba(255,255,255,.20);
+
+    backdrop-filter:
+        blur(18px)
+        saturate(160%);
+
+    -webkit-backdrop-filter:
+        blur(18px)
+        saturate(160%);
+
+    box-shadow:
+        inset 0 1px 0
+        rgba(255,255,255,.20),
+
+        0 12px 28px
+        rgba(0,0,0,.20);
+
+    color:
+        white;
+
+    z-index:
+        5;
+}
+
+
+/* =========================================================
+   CATEGORY
+========================================================= */
+
+.category {
+
+    display:
+        inline-block;
+
+    margin-bottom:
+        8px;
+
+    padding:
+        6px 10px;
+
+    border-radius:
+        50px;
+
+    background:
+        #e21f26;
+
+    color:
+        white;
+
+    font-size:
+        8px;
+
+    font-weight:
+        800;
+
+    letter-spacing:
+        1.4px;
+
+    text-transform:
+        uppercase;
+}
+
+
+/* =========================================================
+   CARD TITLE
+========================================================= */
+
+.card-title {
+
+    display:
+        -webkit-box;
+
+    overflow:
+        hidden;
+
+    -webkit-line-clamp:
+        2;
+
+    -webkit-box-orient:
+        vertical;
+
+    font-size:
+        19px;
+
+    line-height:
+        1.08;
+
+    letter-spacing:
+        -.45px;
+
+    font-weight:
+        750;
+}
+
+
+/* =========================================================
+   DATE
+========================================================= */
+
+.card-date {
+
+    margin-top:
+        9px;
+
+    color:
+        rgba(255,255,255,.58);
+
+    font-size:
+        9px;
+
+    font-weight:
+        700;
+
+    letter-spacing:
+        1.5px;
+}
+
+
+/* =========================================================
+   CENTER CARD
+========================================================= */
+
+.news-card.active {
+
+    border-color:
+        rgba(226,31,38,.55);
+
+    box-shadow:
+
+        0 35px 90px
+        rgba(0,0,0,.20),
+
+        0 0 65px
+        rgba(226,31,38,.12);
+}
+
+
+.news-card.active::before {
+
+    content:
+        "";
+
+    position:
+        absolute;
+
+    top:
+        0;
+
+    left:
+        15%;
+
+    width:
+        70%;
+
+    height:
+        3px;
+
+    border-radius:
+        50px;
+
+    background:
+        #e21f26;
+
+    z-index:
+        20;
+}
+
+
+/* =========================================================
+   HOVER
+========================================================= */
+
+.news-card:not(.active):hover {
+
+    box-shadow:
+        0 30px 75px
+        rgba(226,31,38,.13);
+
+    border-color:
+        rgba(226,31,38,.25);
+}
+
+
+/* =========================================================
+   CONTROLS
+========================================================= */
+
+.controls {
+
+    position:
+        relative;
+
+    z-index:
+        100;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    gap:
+        14px;
+
+    margin:
+        -10px auto 0;
+}
+
+
+.nav-button {
+
+    width:
+        54px;
+
+    height:
+        54px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    border:
+        1px solid
+        rgba(255,255,255,.9);
+
+    border-radius:
+        50%;
+
+    background:
+        rgba(255,255,255,.75);
+
+    backdrop-filter:
+        blur(18px);
+
+    -webkit-backdrop-filter:
+        blur(18px);
+
+    box-shadow:
+
+        0 12px 30px
+        rgba(0,0,0,.09),
+
+        inset 0 1px 0
+        rgba(255,255,255,.95);
+
+    color:
+        #111;
+
+    font-size:
+        20px;
+
+    cursor:
+        pointer;
+
+    transition:
+        transform .3s ease,
+        background .3s ease,
+        color .3s ease;
+}
+
+
+.nav-button:hover {
+
+    background:
+        #e21f26;
+
+    color:
+        #fff;
+
+    transform:
+        translateY(-4px)
+        scale(1.06);
+}
+
+
+/* =========================================================
+   AUTO PLAY
+========================================================= */
+
+.auto-label {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    gap:
+        8px;
+
+    padding:
+        10px 16px;
+
+    border:
+        1px solid
+        rgba(255,255,255,.9);
+
+    border-radius:
+        50px;
+
+    background:
+        rgba(255,255,255,.72);
+
+    backdrop-filter:
+        blur(18px);
+
+    -webkit-backdrop-filter:
+        blur(18px);
+
+    color:
+        #777;
+
+    font-size:
+        8px;
+
+    font-weight:
+        800;
+
+    letter-spacing:
+        1.5px;
+}
+
+
+.auto-dot {
+
+    width:
+        7px;
+
+    height:
+        7px;
+
+    border-radius:
+        50%;
+
+    background:
+        #e21f26;
+
+    animation:
+        pulse 2s infinite;
+}
+
+
+@keyframes pulse {
+
+    0% {
+        box-shadow:
+            0 0 0 0
+            rgba(226,31,38,.4);
+    }
+
+    70% {
+        box-shadow:
+            0 0 0 8px
+            rgba(226,31,38,0);
+    }
+
+    100% {
+        box-shadow:
+            0 0 0 0
+            rgba(226,31,38,0);
+    }
+}
+
+
+/* =========================================================
+   MODAL
+========================================================= */
+
+.modal {
+
+    position:
+        fixed;
+
+    inset:
+        0;
+
+    z-index:
+        10000;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    padding:
+        25px;
+
+    background:
+        rgba(5,5,5,.76);
+
+    backdrop-filter:
+        blur(28px);
+
+    -webkit-backdrop-filter:
+        blur(28px);
+
+    opacity:
+        0;
+
+    visibility:
+        hidden;
+
+    transition:
+        opacity .4s ease,
+        visibility .4s ease;
+}
+
+
+.modal.open {
+
+    opacity:
+        1;
+
+    visibility:
+        visible;
+}
+
+
+/* =========================================================
+   MODAL BOX
+========================================================= */
+
+.modal-box {
+
+    position:
+        relative;
+
+    display:
+        grid;
+
+    grid-template-columns:
+        1.1fr .9fr;
+
+    width:
+        min(1200px,95vw);
+
+    height:
+        min(88vh,820px);
+
+    overflow:
+        hidden;
+
+    border-radius:
+        30px;
+
+    background:
+        rgba(255,255,255,.95);
+
+    box-shadow:
+        0 50px 120px
+        rgba(0,0,0,.4);
+
+    transform:
+        translateY(30px)
+        scale(.95);
+
+    transition:
+        transform .5s
+        cubic-bezier(.2,.8,.2,1);
+}
+
+
+.modal.open
+.modal-box {
+
+    transform:
+        translateY(0)
+        scale(1);
+}
+
+
+/* =========================================================
+   MODAL IMAGE
+========================================================= */
+
+.modal-image {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    padding:
+        35px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #eee,
+            #fff
+        );
+}
+
+
+.modal-image img {
+
+    width:
+        100%;
+
+    height:
+        100%;
+
+    object-fit:
+        contain;
+}
+
+
+/* =========================================================
+   MODAL CONTENT
+========================================================= */
+
+.modal-text {
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+    justify-content:
+        center;
+
+    padding:
+        60px;
+}
+
+
+.modal-category {
+
+    color:
+        #e21f26;
+
+    font-size:
+        10px;
+
+    font-weight:
+        800;
+
+    letter-spacing:
+        2.5px;
+
+    margin-bottom:
+        18px;
+}
+
+
+.modal-title {
+
+    font-size:
+        clamp(30px,4vw,55px);
+
+    line-height:
+        1.02;
+
+    letter-spacing:
+        -2.5px;
+}
+
+
+.modal-date {
+
+    margin-top:
+        20px;
+
+    color:
+        #888;
+
+    font-size:
+        10px;
+
+    font-weight:
+        800;
+
+    letter-spacing:
+        1.5px;
+}
+
+
+.modal-description {
+
+    margin-top:
+        28px;
+
+    color:
+        #666;
+
+    line-height:
+        1.8;
+
+    font-size:
+        15px;
+}
+
+
+/* =========================================================
+   CLOSE
+========================================================= */
+
+.close-modal {
+
+    position:
+        absolute;
+
+    top:
+        18px;
+
+    right:
+        18px;
+
+    width:
+        48px;
+
+    height:
+        48px;
+
+    border:
+        none;
+
+    border-radius:
+        50%;
+
+    background:
+        rgba(15,15,15,.85);
+
+    color:
+        #fff;
+
+    font-size:
+        22px;
+
+    cursor:
+        pointer;
+
+    z-index:
+        30;
+
+    transition:
+        transform .3s ease,
+        background .3s ease;
+}
+
+
+.close-modal:hover {
+
+    background:
+        #e21f26;
+
+    transform:
+        rotate(90deg);
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width:1000px) {
+
+    .news-section {
+
+        min-height:
+            0;
+    }
+
+
+    .news-stage {
+
+        height:
+            520px;
+
+        margin-top:
+            35px;
+    }
+
+
+    .orbit {
+
+        width:
+            850px;
+
+        height:
+            300px;
+    }
+
+
+    .news-card {
+
+        width:
+            255px;
+
+        height:
+            365px;
+
+        margin-left:
+            -127.5px;
+
+        margin-top:
+            -182.5px;
+    }
+
+
+    .modal-box {
+
+        grid-template-columns:
+            1fr;
+
+        height:
+            90vh;
+
+        overflow-y:
+            auto;
+    }
+
+
+    .modal-image {
+
+        height:
+            45vh;
+
+        min-height:
+            280px;
+    }
+
+
+    .modal-text {
+
+        padding:
+            35px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width:650px) {
+
+    .news-section {
+
+        min-height:
+            0;
+
+        padding:
+            35px 12px 15px;
+    }
+
+
+    .news-title {
+
+        font-size:
+            48px;
+
+        letter-spacing:
+            -3px;
+    }
+
+
+    .news-description {
+
+        font-size:
+            13px;
+    }
+
+
+    .news-stage {
+
+        height:
+            430px;
+
+        margin-top:
+            25px;
+    }
+
+
+    .orbit {
+
+        width:
+            560px;
+
+        height:
+            230px;
+    }
+
+
+    .stage-glow {
+
+        width:
+            320px;
+
+        height:
+            280px;
+    }
+
+
+    .news-card {
+
+        width:
+            220px;
+
+        height:
+            315px;
+
+        margin-left:
+            -110px;
+
+        margin-top:
+            -157.5px;
+    }
+
+
+    .card-info {
+
+        min-height:
+            105px;
+
+        padding:
+            12px;
+    }
+
+
+    .card-title {
+
+        font-size:
+            16px;
+    }
+
+
+    .nav-button {
+
+        width:
+            47px;
+
+        height:
+            47px;
+    }
+
+
+    .modal-image {
+
+        height:
+            38vh;
+    }
+
+
+    .modal-text {
+
+        padding:
+            28px 22px 35px;
+    }
+
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion:reduce) {
+
+    .auto-dot {
+
+        animation:
+            none;
+    }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE ZOOM
+========================================================= */
+
+@media (max-width: 1100px) {
+    :root {
+        --site-zoom: 1.05;
+    }
+}
+
+@media (max-width: 650px) {
+    :root {
+        --site-zoom: 1;
+    }
+}
+
+
+/* =========================================================
+   INITIAL VIEWPORT CENTERING
+========================================================= */
+
+html,
+body {
+    width: 100%;
+    min-width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+body {
+    position: relative;
+    left: 0;
+}
+
+.news-section {
+    width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.news-header,
+.news-stage,
+.controls {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.news-stage {
+    left: 0;
+    right: 0;
+}
+
+/* =========================================================
+   SECTION 3 — NEWSLETTER & MEDIA (from news-letter.html)
+========================================================= */
+
+/* =========================================================
+   RESET
+========================================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    margin:0;
+    font-family:
+        Inter,
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    background:#fff;
+    color:#111;
+
+    overflow-x:hidden;
+}
+
+a{
+    color:inherit;
+    text-decoration:none;
+}
+
+
+/* =========================================================
+   MAIN SECTION
+========================================================= */
+
+.sit-media-section{
+
+    --red:#e5222b;
+    --black:#101010;
+
+    position:relative;
+
+    width:100%;
+
+    padding:
+        75px 0 85px;
+
+    background:#fff;
+
+    overflow:hidden;
+}
+
+
+/* =========================================================
+   CONTAINER
+========================================================= */
+
+.sit-media-container{
+
+    width:
+        min(
+            1400px,
+            92%
+        );
+
+    margin:auto;
+
+    position:relative;
+
+    z-index:2;
+}
+
+
+/* =========================================================
+   GRID
+========================================================= */
+
+.sit-media-grid{
+
+    display:grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap:28px;
+
+    align-items:stretch;
+
+}
+
+
+/* =========================================================
+   COMMON PANEL
+========================================================= */
+
+.sit-media-panel{
+
+    min-width:0;
+
+    overflow:hidden;
+
+    border-radius:24px;
+
+}
+
+
+/* =========================================================
+   VIDEO PANEL
+========================================================= */
+
+.sit-video-panel{
+
+    background:#f5f5f5;
+
+    padding:22px;
+
+    border:
+        1px solid
+        #e7e7e7;
+
+}
+
+
+/* =========================================================
+   NEWSLETTER PANEL
+========================================================= */
+
+.sit-newsletter-panel{
+
+    position:relative;
+
+    isolation:isolate;
+
+    background:#101010;
+
+    padding:22px;
+
+    color:#fff;
+
+    overflow:hidden;
+
+    border:
+        1px solid
+        #1c1c1c;
+
+}
+
+
+/* =========================================================
+   NEWSLETTER ATMOSPHERIC GLOW
+========================================================= */
+
+.sit-newsletter-panel::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:360px;
+    height:360px;
+
+    right:-170px;
+    bottom:-165px;
+
+    border-radius:50%;
+
+    background:
+        radial-gradient(
+            circle,
+
+            rgba(229,34,43,.22)
+            0%,
+
+            rgba(229,34,43,.08)
+            35%,
+
+            transparent 70%
+        );
+
+    filter:blur(8px);
+
+    pointer-events:none;
+
+    z-index:-1;
+
+}
+
+
+/* =========================================================
+   LEFT RED RINGS
+========================================================= */
+
+.sit-newsletter-panel::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:220px;
+    height:220px;
+
+    left:-130px;
+    top:145px;
+
+    border-radius:50%;
+
+    border:
+        1px solid
+        rgba(229,34,43,.13);
+
+    box-shadow:
+
+        0 0 0 30px
+        rgba(229,34,43,.025),
+
+        0 0 0 60px
+        rgba(229,34,43,.018),
+
+        0 0 0 90px
+        rgba(229,34,43,.012);
+
+    pointer-events:none;
+
+    z-index:-1;
+
+}
+
+
+/* =========================================================
+   CONTENT ABOVE DECOR
+========================================================= */
+
+.sit-newsletter-panel > *{
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+
+/* =========================================================
+   PANEL LABEL
+========================================================= */
+
+.sit-panel-label{
+
+    font-size:10px;
+
+    font-weight:800;
+
+    letter-spacing:2.5px;
+
+    text-transform:uppercase;
+
+    margin-bottom:8px;
+
+}
+
+.sit-video-panel
+.sit-panel-label{
+
+    color:var(--red);
+
+}
+
+.sit-newsletter-panel
+.sit-panel-label{
+
+    color:#888;
+
+}
+
+
+/* =========================================================
+   MAIN TITLES
+========================================================= */
+
+.sit-panel-title{
+
+    margin:0 0 22px;
+
+    font-size:
+        clamp(
+            42px,
+            4.2vw,
+            64px
+        );
+
+    line-height:.85;
+
+    letter-spacing:-3px;
+
+    font-weight:950;
+
+}
+
+
+/* VIDEO TITLE */
+
+.sit-video-panel
+.sit-panel-title{
+
+    color:#111;
+
+}
+
+
+/* NEWSLETTER TITLE */
+
+.sit-newsletter-panel
+.sit-panel-title{
+
+    color:#fff;
+
+    text-transform:uppercase;
+
+}
+
+.sit-newsletter-panel
+.sit-panel-title span{
+
+    color:var(--red);
+
+}
+
+
+/* =========================================================
+   NEWSLETTER SUBTITLE
+========================================================= */
+
+.sit-panel-subtitle{
+
+    margin-top:-10px;
+
+    margin-bottom:25px;
+
+    max-width:400px;
+
+    color:#888;
+
+    font-size:12px;
+
+    line-height:1.5;
+
+    letter-spacing:.15px;
+
+}
+
+
+/* =========================================================
+   DIRECTOR VIDEO
+========================================================= */
+
+.sit-director-video{
+
+    position:relative;
+
+    display:block;
+
+    width:100%;
+
+    aspect-ratio:16 / 9;
+
+    overflow:hidden;
+
+    border-radius:17px;
+
+    background:#000;
+
+}
+
+.sit-director-video img{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    display:block;
+
+    transition:
+        transform
+        .7s
+        cubic-bezier(.2,.8,.2,1);
+
+}
+
+.sit-director-video:hover img{
+
+    transform:scale(1.045);
+
+}
+
+
+/* =========================================================
+   VIDEO OVERLAY
+========================================================= */
+
+.sit-director-video-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:
+        linear-gradient(
+            to bottom,
+            transparent 48%,
+            rgba(0,0,0,.5)
+        );
+
+}
+
+
+/* =========================================================
+   MAIN PLAY BUTTON
+========================================================= */
+
+.sit-play{
+
+    width:66px;
+    height:46px;
+
+    border-radius:13px;
+
+    background:#ff0000;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    box-shadow:
+        0 15px 35px
+        rgba(0,0,0,.3);
+
+    transition:
+        transform
+        .25s ease;
+
+}
+
+.sit-play::after{
+
+    content:"";
+
+    margin-left:4px;
+
+    border-top:
+        9px solid transparent;
+
+    border-bottom:
+        9px solid transparent;
+
+    border-left:
+        14px solid #fff;
+
+}
+
+.sit-director-video:hover
+.sit-play{
+
+    transform:scale(1.12);
+
+}
+
+
+/* =========================================================
+   VIDEO MARQUEE
+========================================================= */
+
+.sit-video-marquee{
+
+    width:100%;
+
+    overflow:hidden;
+
+    margin-top:22px;
+
+    position:relative;
+
+}
+
+
+/* =========================================================
+   VIDEO EDGE FADE
+========================================================= */
+
+.sit-video-marquee::before,
+.sit-video-marquee::after{
+
+    content:"";
+
+    position:absolute;
+
+    z-index:20;
+
+    top:0;
+    bottom:0;
+
+    width:75px;
+
+    pointer-events:none;
+
+}
+
+.sit-video-marquee::before{
+
+    left:0;
+
+    background:
+        linear-gradient(
+            90deg,
+            #f5f5f5,
+            transparent
+        );
+
+}
+
+.sit-video-marquee::after{
+
+    right:0;
+
+    background:
+        linear-gradient(
+            -90deg,
+            #f5f5f5,
+            transparent
+        );
+
+}
+
+
+/* =========================================================
+   VIDEO TRACK
+========================================================= */
+
+.sit-video-track{
+
+    display:flex;
+
+    width:max-content;
+
+    will-change:transform;
+
+}
+
+
+/* =========================================================
+   VIDEO SET
+========================================================= */
+
+.sit-video-set{
+
+    display:flex;
+
+    flex-shrink:0;
+
+    gap:14px;
+
+}
+
+
+/* =========================================================
+   YOUTUBE CARD
+========================================================= */
+
+.sit-youtube-card{
+
+    position:relative;
+
+    display:block;
+
+    flex:
+        0 0 190px;
+
+    aspect-ratio:16 / 9;
+
+    overflow:hidden;
+
+    border-radius:13px;
+
+    background:#111;
+
+    cursor:pointer;
+
+}
+
+.sit-youtube-card img{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    display:block;
+
+    transition:
+        transform
+        .4s ease;
+
+}
+
+.sit-youtube-card:hover img{
+
+    transform:scale(1.06);
+
+}
+
+
+/* =========================================================
+   YOUTUBE PLAY
+========================================================= */
+
+.sit-youtube-play{
+
+    position:absolute;
+
+    left:50%;
+    top:50%;
+
+    transform:
+        translate(-50%,-50%);
+
+    width:42px;
+    height:30px;
+
+    border-radius:8px;
+
+    background:#ff0000;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+}
+
+.sit-youtube-play::after{
+
+    content:"";
+
+    margin-left:2px;
+
+    border-top:
+        6px solid transparent;
+
+    border-bottom:
+        6px solid transparent;
+
+    border-left:
+        9px solid white;
+
+}
+
+
+/* =========================================================
+   NEWSLETTER MARQUEE
+========================================================= */
+
+.sit-newsletter-marquee{
+
+    width:100%;
+
+    overflow:hidden;
+
+    position:relative;
+
+    padding:
+        12px 0 25px;
+
+}
+
+
+/* =========================================================
+   NEWSLETTER EDGE FADE
+========================================================= */
+
+.sit-newsletter-marquee::before,
+.sit-newsletter-marquee::after{
+
+    content:"";
+
+    position:absolute;
+
+    z-index:30;
+
+    top:0;
+    bottom:0;
+
+    width:100px;
+
+    pointer-events:none;
+
+}
+
+.sit-newsletter-marquee::before{
+
+    left:0;
+
+    background:
+        linear-gradient(
+            90deg,
+            #101010,
+            transparent
+        );
+
+}
+
+.sit-newsletter-marquee::after{
+
+    right:0;
+
+    background:
+        linear-gradient(
+            -90deg,
+            #101010,
+            transparent
+        );
+
+}
+
+
+/* =========================================================
+   NEWSLETTER TRACK
+========================================================= */
+
+.sit-newsletter-track{
+
+    display:flex;
+
+    width:max-content;
+
+    will-change:transform;
+
+}
+
+
+/* =========================================================
+   NEWSLETTER SET
+========================================================= */
+
+.sit-newsletter-set{
+
+    display:flex;
+
+    flex-shrink:0;
+
+    gap:18px;
+
+}
+
+
+/* =========================================================
+   NEWSLETTER CARD
+========================================================= */
+
+.sit-newsletter-card{
+
+    position:relative;
+
+    display:block;
+
+    flex:
+        0 0 210px;
+
+    aspect-ratio:
+        3 / 4;
+
+    overflow:hidden;
+
+    border-radius:17px;
+
+    background:#222;
+
+    border:
+        1px solid
+        rgba(255,255,255,.09);
+
+    cursor:pointer;
+
+    transition:
+
+        transform
+        .45s
+        cubic-bezier(.2,.8,.2,1),
+
+        border-color
+        .3s ease,
+
+        box-shadow
+        .3s ease;
+
+}
+
+
+/* =========================================================
+   NEWSLETTER IMAGE
+========================================================= */
+
+.sit-newsletter-card img{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    display:block;
+
+    user-select:none;
+
+    -webkit-user-drag:none;
+
+    transition:
+        transform
+        .7s
+        cubic-bezier(.2,.8,.2,1);
+
+}
+
+.sit-newsletter-card:hover img{
+
+    transform:scale(1.055);
+
+}
+
+
+/* =========================================================
+   NEWSLETTER OVERLAY
+========================================================= */
+
+.sit-newsletter-card::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+        linear-gradient(
+            180deg,
+            transparent 48%,
+            rgba(0,0,0,.12) 58%,
+            rgba(0,0,0,.92) 100%
+        );
+
+    pointer-events:none;
+
+}
+
+
+/* =========================================================
+   NEWSLETTER HOVER
+========================================================= */
+
+.sit-newsletter-card:hover{
+
+    transform:
+        translateY(-10px)
+        scale(1.02);
+
+    border-color:
+        rgba(229,34,43,.75);
+
+    box-shadow:
+        0 25px 50px
+        rgba(0,0,0,.45);
+
+}
+
+
+/* =========================================================
+   ISSUE LABEL
+========================================================= */
+
+.sit-issue{
+
+    position:absolute;
+
+    z-index:6;
+
+    left:13px;
+    bottom:13px;
+
+    padding:
+        7px 10px;
+
+    border-radius:50px;
+
+    background:
+        var(--red);
+
+    color:#fff;
+
+    font-size:8px;
+
+    font-weight:800;
+
+    letter-spacing:1px;
+
+}
+
+
+/* =========================================================
+   CARD ARROW
+========================================================= */
+
+.sit-newsletter-arrow{
+
+    position:absolute;
+
+    z-index:7;
+
+    right:13px;
+    bottom:13px;
+
+    width:31px;
+    height:31px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:
+        rgba(255,255,255,.93);
+
+    color:#111;
+
+    font-size:14px;
+
+    transition:
+        .3s ease;
+
+}
+
+.sit-newsletter-card:hover
+.sit-newsletter-arrow{
+
+    background:
+        var(--red);
+
+    color:#fff;
+
+    transform:
+        translateX(4px);
+
+}
+
+
+/* =========================================================
+   VIEW ALL
+========================================================= */
+
+.sit-view-all{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    margin-top:3px;
+
+    padding:
+        11px 17px;
+
+    border:
+        1px solid
+        rgba(255,255,255,.18);
+
+    border-radius:50px;
+
+    color:#fff;
+
+    background:
+        rgba(255,255,255,.045);
+
+    font-size:9px;
+
+    font-weight:800;
+
+    letter-spacing:1px;
+
+    transition:
+        .3s ease;
+
+}
+
+.sit-view-all:hover{
+
+    background:
+        var(--red);
+
+    border-color:
+        var(--red);
+
+    transform:
+        translateY(-2px);
+
+}
+
+
+/* =========================================================
+   BOTTOM STATUS
+========================================================= */
+
+.sit-news-bottom{
+
+    margin-top:16px;
+
+    padding-top:13px;
+
+    border-top:
+        1px solid
+        rgba(255,255,255,.09);
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    color:#666;
+
+    font-size:7px;
+
+    letter-spacing:1.2px;
+
+}
+
+.sit-auto{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+}
+
+.sit-auto-dot{
+
+    width:6px;
+    height:6px;
+
+    border-radius:50%;
+
+    background:
+        var(--red);
+
+    box-shadow:
+        0 0 0 5px
+        rgba(229,34,43,.09);
+
+    animation:
+        pulse
+        1.6s
+        infinite;
+
+}
+
+@keyframes pulse{
+
+    50%{
+        opacity:.35;
+    }
+
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media(max-width:950px){
+
+    .sit-media-grid{
+
+        grid-template-columns:
+            1fr;
+
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media(max-width:600px){
+
+    .sit-media-section{
+
+        padding:
+            48px 0 60px;
+
+    }
+
+    .sit-media-container{
+
+        width:94%;
+
+    }
+
+    .sit-video-panel,
+    .sit-newsletter-panel{
+
+        padding:17px;
+
+        border-radius:20px;
+
+    }
+
+    .sit-youtube-card{
+
+        flex-basis:
+            155px;
+
+    }
+
+    .sit-newsletter-card{
+
+        flex-basis:
+            175px;
+
+    }
+
+    .sit-panel-title{
+
+        font-size:38px;
+
+        letter-spacing:-2px;
+
+    }
+
+    .sit-panel-subtitle{
+
+        font-size:11px;
+
+    }
+
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media(prefers-reduced-motion:reduce){
+
+    .sit-auto-dot{
+
+        animation:none;
+
+    }
+
+}
+</style>
+</head>
+
+
+<body>
+
+<nav class="sit-topnav">
+  <div class="sit-topnav-inner">
+    <div class="sit-topnav-brand">SIT&nbsp;NAGPUR</div>
+    <div class="sit-topnav-links">
+      <a href="#rankings">Rankings</a>
+      <a href="#newsUpdates">News</a>
+      <a href="#newsletter">Newsletter</a>
+    </div>
+  </div>
+</nav>
+
+<section class="sit-rankings" id="rankings">
+
+<div class="ranking-container">
+
+
+<!-- =====================================================
+     HEADER
+====================================================== -->
+
+<div class="ranking-head">
+
+    <div class="brand">
+
+        <span class="brand-line"></span>
+
+        SIU RANKINGS
+
+    </div>
+
+    <div class="live">
+
+        <span class="live-dot"></span>
+
+        LIVE RANKING INDEX
+
+    </div>
+
+</div>
+
+
+<!-- =====================================================
+     IMAGE CAROUSEL
+====================================================== -->
+
+<div class="logo-rail">
+
+<div
+    class="logo-track"
+    id="logoTrack"
+>
+
+</div>
+
+</div>
+
+
+<!-- =====================================================
+     HEADING
+====================================================== -->
+
+<div class="ranking-heading">
+
+    <div>
+
+        <h1>
+            RANKINGS<span>.</span>
+        </h1>
+
+        <div class="heading-line"></div>
+
+    </div>
+
+    <div class="heading-copy">
+
+        Discover the latest global,
+        Asian and Indian recognition
+        achieved by Symbiosis
+        International University.
+
+    </div>
+
+</div>
+
+
+<!-- =====================================================
+     MAIN
+====================================================== -->
+
+<div class="ranking-panel">
+
+
+<!-- =====================================================
+     VISUAL
+====================================================== -->
+
+<div class="visual">
+
+
+<div class="visual-label">
+
+    <small>
+        SIT NAGPUR
+    </small>
+
+    <strong id="visualTitle">
+        Global Position
+    </strong>
+
+</div>
+
+
+<!-- BIG NUMBER -->
+
+<div class="big-rank">
+
+    <small>
+        CURRENT POSITION
+    </small>
+
+    <div
+        class="big-number"
+        id="bigNumber"
+    >
+        655
+        <span>th</span>
+    </div>
+
+</div>
+
+
+<!-- =====================================================
+     GLOBAL + INDIA
+====================================================== -->
+
+<div class="world-map">
+
+
+<!-- GLOBAL -->
+
+<div class="globe-wrap">
+
+    <div class="globe-orbit"></div>
+
+    <div class="globe">
+
+        <div class="global-beacon"></div>
+
+    </div>
+
+    <div class="global-label">
+        GLOBAL
+    </div>
+
+</div>
+
+
+<div class="map-divider"></div>
+
+
+<!-- INDIA -->
+
+<div class="india-wrap">
+
+    <div class="india-glow"></div>
+
+    <img
+        class="india"
+        src="https://simplemaps.com/static/svg/country/in/admin1/in.svg"
+        alt="India Map"
+    >
+
+    <div class="nagpur"></div>
+
+    <div class="map-label">
+        INDIA • NAGPUR
+    </div>
+
+</div>
+
+
+</div>
+
+
+<!-- =====================================================
+     STATS
+====================================================== -->
+
+<div class="stats">
+
+    <div class="stat">
+
+        <strong id="globalRank">
+            655<sup>th</sup>
+        </strong>
+
+        <span>
+            GLOBAL RANK
+        </span>
+
+    </div>
+
+
+    <div class="stat">
+
+        <strong id="indiaRank">
+            19<sup>th</sup>
+        </strong>
+
+        <span>
+            IN INDIA
+        </span>
+
+    </div>
+
+
+    <div class="stat">
+
+        <strong id="privateRank">
+            4<sup>th</sup>
+        </strong>
+
+        <span>
+            PRIVATE UNIVERSITY
+        </span>
+
+    </div>
+
+</div>
+
+
+</div>
+
+
+<!-- =====================================================
+     SELECTOR
+====================================================== -->
+
+<aside class="selector">
+
+<div class="selector-head">
+
+    <span>
+        Explore Rankings
+    </span>
+
+    <div
+        class="year"
+        id="year"
+    >
+        2027
+    </div>
+
+</div>
+
+
+<div
+    class="list"
+    id="list"
+></div>
+
+
+<div class="progress">
+
+    <span
+        id="progress"
+    ></span>
+
+</div>
+
+
+</aside>
+
+
+</div>
+
+</div>
+
+</section>
+
+<section
+    class="news-section"
+    id="newsUpdates">
+
+
+    <div class="bg-orb one"></div>
+
+    <div class="bg-orb two"></div>
+
+
+    <!-- =====================================================
+         HEADER
+    ====================================================== -->
+
+    <header class="news-header">
+
+        <div class="eyebrow">
+            SIT NAGPUR
+        </div>
+
+
+        <h1 class="news-title">
+
+            News
+            <span>Updates.</span>
+
+        </h1>
+
+
+        <p class="news-description">
+
+            Discover the latest happenings,
+            achievements, events and stories
+            from Symbiosis Institute of Technology.
+
+        </p>
+
+
+        <div class="header-divider"></div>
+
+    </header>
+
+
+
+    <!-- =====================================================
+         CAROUSEL
+    ====================================================== -->
+
+    <div class="news-stage">
+
+        <div class="stage-glow"></div>
+
+        <div class="orbit"></div>
+
+        <div
+            class="carousel"
+            id="carousel">
+        </div>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         CONTROLS
+    ====================================================== -->
+
+    <div class="controls">
+
+        <button
+            class="nav-button"
+            id="prev"
+            aria-label="Previous news">
+
+            ←
+
+        </button>
+
+
+        <div class="auto-label">
+
+            <span class="auto-dot"></span>
+
+            AUTO PLAY
+
+        </div>
+
+
+        <button
+            class="nav-button"
+            id="next"
+            aria-label="Next news">
+
+            →
+
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     MODAL
+========================================================= -->
+
+<div
+    class="modal"
+    id="modal">
+
+
+    <div class="modal-box">
+
+
+        <button
+            class="close-modal"
+            id="closeModal"
+            aria-label="Close">
+
+            ×
+
+        </button>
+
+
+        <div class="modal-image">
+
+            <img
+                id="modalImg"
+                src=""
+                alt="">
+
+        </div>
+
+
+        <div class="modal-text">
+
+
+            <div
+                class="modal-category"
+                id="modalCategory">
+            </div>
+
+
+            <h2
+                class="modal-title"
+                id="modalTitle">
+            </h2>
+
+
+            <div
+                class="modal-date"
+                id="modalDate">
+            </div>
+
+
+            <p
+                class="modal-description"
+                id="modalDescription">
+            </p>
+
+
+        </div>
+
+    </div>
+
+</div>
+
+<section class="sit-media-section" id="newsletter">
+
+<div class="sit-media-container">
+
+<div class="sit-media-grid">
+
+
+<!-- =====================================================
+     LEFT PANEL — VIDEOS
+====================================================== -->
+
+<div class="sit-media-panel sit-video-panel">
+
+
+<div class="sit-panel-label">
+    SIT NAGPUR • VIDEO
+</div>
+
+
+<h2 class="sit-panel-title">
+    Voices &amp; Stories.
+</h2>
+
+
+<!-- DIRECTOR VIDEO -->
+
+<a
+    class="sit-director-video"
+    href="https://www.youtube.com/watch?v=2j03V-pObm8"
+    target="_blank"
+    rel="noopener noreferrer"
+>
+
+    <img
+        src="https://sitnagpur.edu.in/images/youtube/director-youtube.png"
+        alt="SIT Nagpur Director"
+    >
+
+    <div class="sit-director-video-overlay">
+
+        <div class="sit-play"></div>
+
+    </div>
+
+</a>
+
+
+<!-- MOVING YOUTUBE VIDEOS -->
+
+<div class="sit-video-marquee">
+
+<div
+    class="sit-video-track"
+    id="sitVideoTrack"
+>
+
+<div
+    class="sit-video-set"
+    id="sitVideoSet"
+>
+
+
+<!-- VIDEO 1 -->
+
+<a
+    class="sit-youtube-card"
+    href="https://www.youtube.com/watch?v=2C2BbrNA3nw"
+    target="_blank"
+    rel="noopener noreferrer"
+>
+
+    <img
+        src="https://img.youtube.com/vi/2C2BbrNA3nw/maxresdefault.jpg"
+        alt="SIT Nagpur YouTube video"
+    >
+
+    <span class="sit-youtube-play"></span>
+
+</a>
+
+
+<!-- VIDEO 2 -->
+
+<a
+    class="sit-youtube-card"
+    href="https://www.youtube.com/watch?v=twQMdxAtgFs"
+    target="_blank"
+    rel="noopener noreferrer"
+>
+
+    <img
+        src="https://img.youtube.com/vi/twQMdxAtgFs/maxresdefault.jpg"
+        alt="SIT Nagpur YouTube video"
+    >
+
+    <span class="sit-youtube-play"></span>
+
+</a>
+
+
+<!-- VIDEO 3 -->
+
+<a
+    class="sit-youtube-card"
+    href="https://www.youtube.com/watch?v=sLqsPP3XpIA"
+    target="_blank"
+    rel="noopener noreferrer"
+>
+
+    <img
+        src="https://sitnagpur.edu.in/images/youtube/rishikesh-tcs.png"
+        alt="SIT Nagpur YouTube video"
+    >
+
+    <span class="sit-youtube-play"></span>
+
+</a>
+
+
+<!-- VIDEO 4 -->
+
+<a
+    class="sit-youtube-card"
+    href="https://www.youtube.com/watch?v=uxAB3_jGFxw"
+    target="_blank"
+    rel="noopener noreferrer"
+>
+
+    <img
+        src="https://sitnagpur.edu.in/images/youtube/hcl-vedant.png"
+        alt="SIT Nagpur YouTube video"
+    >
+
+    <span class="sit-youtube-play"></span>
+
+</a>
+
+
+<!-- VIDEO 5 -->
+
+<a
+    class="sit-youtube-card"
+    href="https://www.youtube.com/watch?v=zaVUPQrtpNY"
+    target="_blank"
+    rel="noopener noreferrer"
+>
+
+    <img
+        src="https://img.youtube.com/vi/zaVUPQrtpNY/maxresdefault.jpg"
+        alt="SIT Nagpur YouTube video"
+    >
+
+    <span class="sit-youtube-play"></span>
+
+</a>
+
+
+<!-- VIDEO 6 -->
+
+<a
+    class="sit-youtube-card"
+    href="https://www.youtube.com/watch?v=Co87KmuBZnY"
+    target="_blank"
+    rel="noopener noreferrer"
+>
+
+    <img
+        src="https://sitnagpur.edu.in/images/youtube/gayatri-globallogic.png"
+        alt="SIT Nagpur YouTube video"
+    >
+
+    <span class="sit-youtube-play"></span>
+
+</a>
+
+
+</div>
+
+</div>
+
+</div>
+
+
+</div>
+
+
+
+<!-- =====================================================
+     RIGHT PANEL — NEWSLETTER
+====================================================== -->
+
+<div class="sit-media-panel sit-newsletter-panel">
+
+
+<div class="sit-panel-label">
+    SIT NAGPUR • CAMPUS PUBLICATIONS
+</div>
+
+
+<h2 class="sit-panel-title">
+    NEWSLETTER<span>.</span>
+</h2>
+
+
+<p class="sit-panel-subtitle">
+    Voices &amp; Stories from the SIT Nagpur community.
+</p>
+
+
+<!-- NEWSLETTER MARQUEE -->
+
+<div class="sit-newsletter-marquee">
+
+<div
+    class="sit-newsletter-track"
+    id="sitNewsletterTrack"
+>
+
+<div
+    class="sit-newsletter-set"
+    id="sitNewsletterSet"
+>
+
+
+<!-- =================================================
+     ISSUE 11
+================================================== -->
+
+<a
+    class="sit-newsletter-card"
+    href="https://sitnagpur.edu.in/newsletter/issue11"
+    target="_blank"
+    rel="noopener noreferrer"
+>
+
+    <img
+        src="https://sitnagpur.edu.in/images/newslattor/isssue-10.webp"
+        alt="SIT Newsletter Issue 11"
+        draggable="false"
+    >
+
+    <span class="sit-issue">
+        ISSUE 11
+    </span>
+
+    <span class="sit-newsletter-arrow">
+        →
+    </span>
+
+</a>
+
+
+<!-- ISSUE 10 -->
+
+<a
+    class="sit-newsletter-card"
+    href="https://sitnagpur.edu.in/newsletter/issue10"
+    target="_blank"
+    rel="noopener noreferrer"
+>
+
+    <img
+        src="https://sitnagpur.edu.in/images/newslattor/issue10.webp"
+        alt="SIT Newsletter Issue 10"
+        draggable="false"
+    >
+
+    <span class="sit-issue">
+        ISSUE 10
+    </span>
+
+    <span class="sit-newsletter-arrow">
+        →
+    </span>
+
+</a>
+
+
+<!-- ISSUE 9 -->
+
+<a
+    class="sit-newsletter-card"
+    href="https://sitnagpur.edu.in/newsletter/issue9"
+    target="_blank"
+    rel="noopener noreferrer"
+>
+
+    <img
+        src="https://sitnagpur.edu.in/images/newslattor/issues9.webp"
+        alt="SIT Newsletter Issue 9"
+        draggable="false"
+    >
+
+    <span class="sit-issue">
+        ISSUE 9
+    </span>
+
+    <span class="sit-newsletter-arrow">
+        →
+    </span>
+
+</a>
+
+
+<!-- ISSUE 8 -->
+
+<a
+    class="sit-newsletter-card"
+    href="https://sitnagpur.edu.in/newsletter/issue8"
+    target="_blank"
+    rel="noopener noreferrer"
+>
+
+    <img
+        src="https://sitnagpur.edu.in/images/newslattor/issues8.webp"
+        alt="SIT Newsletter Issue 8"
+        draggable="false"
+    >
+
+    <span class="sit-issue">
+        ISSUE 8
+    </span>
+
+    <span class="sit-newsletter-arrow">
+        →
+    </span>
+
+</a>
+
+
+<!-- ISSUE 7 -->
+
+<a
+    class="sit-newsletter-card"
+    href="https://sitnagpur.edu.in/newsletter/issue7"
+    target="_blank"
+    rel="noopener noreferrer"
+>
+
+    <img
+        src="https://sitnagpur.edu.in/images/newslattor/issue7.webp"
+        alt="SIT Newsletter Issue 7"
+        draggable="false"
+    >
+
+    <span class="sit-issue">
+        ISSUE 7
+    </span>
+
+    <span class="sit-newsletter-arrow">
+        →
+    </span>
+
+</a>
+
+
+<!-- ISSUE 6 -->
+
+<a
+    class="sit-newsletter-card"
+    href="https://sitnagpur.edu.in/newsletter/issue6"
+    target="_blank"
+    rel="noopener noreferrer"
+>
+
+    <img
+        src="https://sitnagpur.edu.in/images/newslattor/issue-6.png"
+        alt="SIT Newsletter Issue 6"
+        draggable="false"
+    >
+
+    <span class="sit-issue">
+        ISSUE 6
+    </span>
+
+    <span class="sit-newsletter-arrow">
+        →
+    </span>
+
+</a>
+
+
+<!-- ISSUE 5 -->
+
+<a
+    class="sit-newsletter-card"
+    href="https://sitnagpur.edu.in/newsletter/issue5"
+    target="_blank"
+    rel="noopener noreferrer"
+>
+
+    <img
+        src="https://sitnagpur.edu.in/images/newslattor/issue-5.png"
+        alt="SIT Newsletter Issue 5"
+        draggable="false"
+    >
+
+    <span class="sit-issue">
+        ISSUE 5
+    </span>
+
+    <span class="sit-newsletter-arrow">
+        →
+    </span>
+
+</a>
+
+
+<!-- ISSUE 4 -->
+
+<a
+    class="sit-newsletter-card"
+    href="https://sitnagpur.edu.in/newsletter/issue4"
+    target="_blank"
+    rel="noopener noreferrer"
+>
+
+    <img
+        src="https://sitnagpur.edu.in/images/newslattor/issue-4.png"
+        alt="SIT Newsletter Issue 4"
+        draggable="false"
+    >
+
+    <span class="sit-issue">
+        ISSUE 4
+    </span>
+
+    <span class="sit-newsletter-arrow">
+        →
+    </span>
+
+</a>
+
+
+<!-- ISSUE 3 -->
+
+<a
+    class="sit-newsletter-card"
+    href="https://sitnagpur.edu.in/newsletter/issue3"
+    target="_blank"
+    rel="noopener noreferrer"
+>
+
+    <img
+        src="https://sitnagpur.edu.in/images/newslattor/issue-3.png"
+        alt="SIT Newsletter Issue 3"
+        draggable="false"
+    >
+
+    <span class="sit-issue">
+        ISSUE 3
+    </span>
+
+    <span class="sit-newsletter-arrow">
+        →
+    </span>
+
+</a>
+
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- =================================================
+     VIEW ALL — FULL URL
+================================================== -->
+
+<a
+    href="https://sitnagpur.edu.in/newsletter"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="sit-view-all"
+>
+
+    VIEW ALL NEWSLETTERS
+
+    <span>→</span>
+
+</a>
+
+
+<!-- =================================================
+     STATUS
+================================================== -->
+
+<div class="sit-news-bottom">
+
+    <div class="sit-auto">
+
+        <span class="sit-auto-dot"></span>
+
+        AUTO ROTATING
+
+    </div>
+
+    <span>
+        HOVER TO PAUSE • CLICK TO READ
+    </span>
+
+</div>
+
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+<script>
+/* =========================================================
+   ALL RANKING LOGOS FROM YOUR SUPPLIED SIT SOURCE
+========================================================= */
+
+const rankings = [
+
+{
+    title:
+        "QS World University Rankings 2027",
+
+    year:"2027",
+
+    logo:
+        "https://sitnagpur.edu.in/images/WUR.webp",
+
+    global:"655th",
+
+    india:"19th",
+
+    private:"4th",
+
+    position:"Global Position"
+},
+
+{
+    title:
+        "QS World University Rankings 2027 in Employer Reputation",
+
+    year:"2027",
+
+    logo:
+        "https://sitnagpur.edu.in/images/university_ranking.webp",
+
+    global:"85th",
+
+    india:"5th",
+
+    private:"11th",
+
+    position:"Employer Reputation"
+},
+
+{
+    title:
+        "QS Ranking (SIU) India, Asia and World 2026",
+
+    year:"2026",
+
+    logo:
+        "https://sitnagpur.edu.in/images/WUR_by-Subject-logo.webp",
+
+    global:"200th",
+
+    india:"20th",
+
+    private:"43rd",
+
+    position:"Asia Position"
+},
+
+{
+    title:
+        "QS Asia Rankings 2026 among Private – Not for Profit Institutions",
+
+    year:"2026",
+
+    logo:
+        "https://sitnagpur.edu.in/images/IGauge_logo.webp",
+
+    global:"40th",
+
+    india:"12th",
+
+    private:"9th",
+
+    position:"Asia Ranking"
+},
+
+{
+    title:
+        "NIRF 2025 Rankings",
+
+    year:"2025",
+
+    logo:
+        "https://sitnagpur.edu.in/images/logo1.webp",
+
+    global:"—",
+
+    india:"—",
+
+    private:"—",
+
+    position:"NIRF Ranking"
+},
+
+{
+    title:
+        "ShanghaiRanking’s Global Ranking of Academic Subjects (GRAS) 2025",
+
+    year:"2025",
+
+    logo:
+        "https://sitnagpur.edu.in/images/logo2.webp",
+
+    global:"101–150",
+
+    india:"1st",
+
+    private:"—",
+
+    position:"Academic Subject Ranking"
+},
+
+{
+    title:
+        "SIU's U.S. News Best Global Universities Rankings 2025",
+
+    year:"2025",
+
+    logo:
+        "https://sitnagpur.edu.in/images/logo3.webp",
+
+    global:"727",
+
+    india:"10th",
+
+    private:"—",
+
+    position:"Global Position"
+}
+
+];
+
+
+/* =========================================================
+   COMMON LINK
+========================================================= */
+
+const ACCREDITATION_URL =
+    "https://www.siu.edu.in/about-us/why-us/accreditation-and-recognition";
+
+
+/* =========================================================
+   LOGO CAROUSEL
+========================================================= */
+
+const logoTrack =
+    document.getElementById(
+        "logoTrack"
+    );
+
+
+/*
+   Duplicate the complete set.
+
+   This is what makes the animation
+   continuous instead of snapping.
+*/
+
+[
+    ...rankings,
+    ...rankings
+].forEach(
+    (item,index)=>{
+
+        const a =
+            document.createElement(
+                "a"
+            );
+
+        a.href =
+            ACCREDITATION_URL;
+
+        a.target =
+            "_blank";
+
+        a.rel =
+            "noopener noreferrer";
+
+        a.className =
+            "logo-link";
+
+
+        a.innerHTML = `
+
+            <img
+                src="${item.logo}"
+                alt="${item.title}"
+            >
+
+        `;
+
+
+        logoTrack.appendChild(a);
+
+    }
+);
+
+
+/* =========================================================
+   SELECTOR
+========================================================= */
+
+const list =
+    document.getElementById(
+        "list"
+    );
+
+
+rankings.forEach(
+    (item,index)=>{
+
+        const button =
+            document.createElement(
+                "button"
+            );
+
+        button.className =
+            "item";
+
+        button.textContent =
+            item.title;
+
+        button.onclick =
+            ()=>{
+                select(
+                    index,
+                    true
+                );
+            };
+
+        list.appendChild(
+            button
+        );
+
+    }
+);
+
+
+/* =========================================================
+   ELEMENTS
+========================================================= */
+
+const bigNumber =
+    document.getElementById(
+        "bigNumber"
+    );
+
+const globalRank =
+    document.getElementById(
+        "globalRank"
+    );
+
+const indiaRank =
+    document.getElementById(
+        "indiaRank"
+    );
+
+const privateRank =
+    document.getElementById(
+        "privateRank"
+    );
+
+const year =
+    document.getElementById(
+        "year"
+    );
+
+const visualTitle =
+    document.getElementById(
+        "visualTitle"
+    );
+
+const progress =
+    document.getElementById(
+        "progress"
+    );
+
+
+let current =
+    0;
+
+let timer =
+    null;
+
+
+/*
+   6.5 seconds per ranking.
+*/
+
+const AUTO_TIME =
+    6500;
+
+
+/* =========================================================
+   FORMAT
+========================================================= */
+
+function formatRank(
+    value
+){
+
+    if(
+        value === "—"
+    ){
+
+        return "—";
+
+    }
+
+    const m =
+        value.match(
+            /^(.+?)(st|nd|rd|th)$/
+        );
+
+
+    if(!m){
+
+        return value;
+
+    }
+
+
+    return `
+        ${m[1]}
+        <sup>${m[2]}</sup>
+    `;
+
+}
+
+
+/* =========================================================
+   SELECT
+========================================================= */
+
+function select(
+    index,
+    manual=false
+){
+
+    current =
+        index;
+
+    const item =
+        rankings[index];
+
+
+    /*
+       Animate big number.
+    */
+
+    bigNumber.style.opacity =
+        "0";
+
+    bigNumber.style.transform =
+        "translateY(10px)";
+
+
+    setTimeout(
+        ()=>{
+
+            const match =
+                item.global.match(
+                    /^(.+?)(st|nd|rd|th)$/
+                );
+
+
+            if(match){
+
+                bigNumber.innerHTML = `
+
+                    ${match[1]}
+
+                    <span>
+                        ${match[2]}
+                    </span>
+
+                `;
+
+            }
+            else{
+
+                bigNumber.innerHTML =
+                    item.global;
+
+            }
+
+
+            bigNumber.style.opacity =
+                "1";
+
+            bigNumber.style.transform =
+                "translateY(0)";
+
+        },
+        150
+    );
+
+
+    globalRank.innerHTML =
+        formatRank(
+            item.global
+        );
+
+    indiaRank.innerHTML =
+        formatRank(
+            item.india
+        );
+
+    privateRank.innerHTML =
+        formatRank(
+            item.private
+        );
+
+    year.textContent =
+        item.year;
+
+    visualTitle.textContent =
+        item.position;
+
+
+    /*
+       active item
+    */
+
+    document
+        .querySelectorAll(
+            ".item"
+        )
+        .forEach(
+            (el,i)=>{
+
+                el.classList.toggle(
+                    "active",
+                    i === index
+                );
+
+            }
+        );
+
+
+    restartProgress();
+
+
+    if(manual){
+
+        restartAuto();
+
+    }
+
+}
+
+
+/* =========================================================
+   AUTO ROTATION
+========================================================= */
+
+function startAuto(){
+
+    clearInterval(
+        timer
+    );
+
+    timer =
+        setInterval(
+            ()=>{
+
+                current =
+                    (
+                        current + 1
+                    )
+                    %
+                    rankings.length;
+
+                select(
+                    current
+                );
+
+            },
+            AUTO_TIME
+        );
+
+}
+
+
+function restartAuto(){
+
+    clearInterval(
+        timer
+    );
+
+    startAuto();
+
+}
+
+
+/* =========================================================
+   PROGRESS
+========================================================= */
+
+function restartProgress(){
+
+    progress.style.transition =
+        "none";
+
+    progress.style.width =
+        "0";
+
+
+    requestAnimationFrame(
+        ()=>{
+
+            requestAnimationFrame(
+                ()=>{
+
+                    progress.style.transition =
+                        `
+                        width
+                        ${AUTO_TIME}ms
+                        linear
+                        `;
+
+                    progress.style.width =
+                        "100%";
+
+                }
+            );
+
+        }
+    );
+
+}
+
+
+/* =========================================================
+   PAUSE RANKING ROTATION ON HOVER
+========================================================= */
+
+const panel =
+    document.querySelector(
+        ".ranking-panel"
+    );
+
+
+panel.addEventListener(
+    "mouseenter",
+    ()=>{
+
+        clearInterval(
+            timer
+        );
+
+    }
+);
+
+
+panel.addEventListener(
+    "mouseleave",
+    ()=>{
+
+        restartAuto();
+
+        restartProgress();
+
+    }
+);
+
+
+/* =========================================================
+   START
+========================================================= */
+
+window.addEventListener(
+    "load",
+    ()=>{
+
+        select(0);
+
+        startAuto();
+
+    }
+);
+</script>
+
+<script>
+/* =========================================================
+   NEWS DATA
+
+   Add future news here.
+========================================================= */
+
+const news = [
+
+    {
+        image: "1.png",
+        category: "CAMPUS NEWS",
+        date: "12 AUG 2026",
+        title:
+            "SIT launches feeder bus service to Metro station",
+        description:
+            "Symbiosis Institute of Technology, Nagpur has introduced a new feeder bus service designed to improve campus connectivity and make daily travel more convenient for students and staff."
+    },
+
+    {
+        image: "2.png",
+        category: "CAMPUS UPDATE",
+        date: "10 AUG 2026",
+        title:
+            "SIT strengthens its collaboration with the community",
+        description:
+            "A new initiative brings SIT closer to the surrounding community through collaboration, knowledge sharing and new opportunities for students."
+    },
+
+    {
+        image: "3.png",
+        category: "STUDENT LIFE",
+        date: "08 AUG 2026",
+        title:
+            "SIT welcomes students with an engaging campus experience",
+        description:
+            "Students come together for activities designed to create meaningful connections and introduce newcomers to life at SIT Nagpur."
+    },
+
+    {
+        image: "4.png",
+        category: "EVENTS",
+        date: "05 AUG 2026",
+        title:
+            "New events and activities arrive at SIT Nagpur",
+        description:
+            "The institute continues to create opportunities through technical events, cultural activities, workshops and collaborative experiences."
+    },
+
+    {
+        image: "5.png",
+        category: "ACHIEVEMENT",
+        date: "02 AUG 2026",
+        title:
+            "SIT students make their mark through innovation",
+        description:
+            "Students from SIT Nagpur continue to explore innovative ideas and demonstrate their technical skills through projects and competitions."
+    },
+
+    {
+        image: "6.png",
+        category: "SIT NEWS",
+        date: "30 JUL 2026",
+        title:
+            "Building the future at Symbiosis Institute of Technology",
+        description:
+            "SIT continues to expand opportunities for students through technology, innovation and student development."
+    },
+
+    {
+        image: "7.png",
+        category: "CAMPUS NEWS",
+        date: "28 JUL 2026",
+        title:
+            "SIT Nagpur expands opportunities for students",
+        description:
+            "New initiatives and academic activities continue to create opportunities for students to learn, collaborate and grow."
+    },
+
+    {
+        image: "8.png",
+        category: "EVENTS",
+        date: "25 JUL 2026",
+        title:
+            "Students come together for a new campus initiative",
+        description:
+            "An exciting campus initiative brought students and faculty together for an engaging and collaborative experience."
+    },
+
+    {
+        image: "9.png",
+        category: "ACHIEVEMENT",
+        date: "22 JUL 2026",
+        title:
+            "Innovation and technology take centre stage at SIT",
+        description:
+            "SIT Nagpur continues to encourage innovation and technology-driven thinking through student projects and institutional initiatives."
+    },
+
+    {
+        image: "10.png",
+        category: "SIT NEWS",
+        date: "20 JUL 2026",
+        title:
+            "Another milestone for SIT Nagpur",
+        description:
+            "The institute continues its journey towards creating a dynamic environment focused on technology, education and student development."
+    }
+
+];
+
+
+/* =========================================================
+   DOM
+========================================================= */
+
+const carousel =
+    document.getElementById(
+        "carousel"
+    );
+
+const prevButton =
+    document.getElementById(
+        "prev"
+    );
+
+const nextButton =
+    document.getElementById(
+        "next"
+    );
+
+const modal =
+    document.getElementById(
+        "modal"
+    );
+
+const closeModalButton =
+    document.getElementById(
+        "closeModal"
+    );
+
+const modalImg =
+    document.getElementById(
+        "modalImg"
+    );
+
+const modalCategory =
+    document.getElementById(
+        "modalCategory"
+    );
+
+const modalTitle =
+    document.getElementById(
+        "modalTitle"
+    );
+
+const modalDate =
+    document.getElementById(
+        "modalDate"
+    );
+
+const modalDescription =
+    document.getElementById(
+        "modalDescription"
+    );
+
+
+/* =========================================================
+   SPEED
+
+   Change ONLY this number.
+
+   0.020 = very slow
+   0.030 = slow
+   0.035 = recommended
+   0.045 = faster
+   0.060 = fast
+========================================================= */
+
+const AUTO_SPEED =
+    0.070;
+
+
+/* =========================================================
+   CONTINUOUS POSITION
+
+   Fractional value allows continuous movement.
+
+   0
+   0.01
+   0.02
+   0.03
+   ...
+========================================================= */
+
+let currentPosition =
+    0;
+
+let targetPosition =
+    null;
+
+let lastTime =
+    performance.now();
+
+
+/* =========================================================
+   CREATE CARDS
+========================================================= */
+
+function createCards() {
+
+    carousel.innerHTML =
+        "";
+
+
+    news.forEach(
+        (item,index) => {
+
+            const card =
+                document.createElement(
+                    "article"
+                );
+
+
+            card.className =
+                "news-card";
+
+
+            card.dataset.index =
+                index;
+
+
+            card.innerHTML = `
+
+                <div class="card-image">
+
+                    <img
+                        src="${item.image}"
+                        alt="${item.title}"
+                        draggable="false">
+
+                </div>
+
+
+                <div class="card-info">
+
+                    <span class="category">
+
+                        ${item.category}
+
+                    </span>
+
+
+                    <h2 class="card-title">
+
+                        ${item.title}
+
+                    </h2>
+
+
+                    <div class="card-date">
+
+                        ${item.date}
+
+                    </div>
+
+                </div>
+
+            `;
+
+
+            card.addEventListener(
+                "click",
+                () => {
+
+                    const index =
+                        Number(
+                            card.dataset.index
+                        );
+
+
+                    const offset =
+                        getOffset(index);
+
+
+                    if (
+                        Math.abs(offset) <
+                        0.12
+                    ) {
+
+                        openModal(index);
+
+                        return;
+
+                    }
+
+
+                    targetPosition =
+                        currentPosition +
+                        offset;
+
+                }
+            );
+
+
+            carousel.appendChild(
+                card
+            );
+
+        }
+    );
+
+}
+
+
+/* =========================================================
+   OFFSET
+========================================================= */
+
+function getOffset(index) {
+
+    const total =
+        news.length;
+
+
+    let offset =
+        index -
+        currentPosition;
+
+
+    /*
+       Circular wrapping.
+    */
+
+    while (
+        offset >
+        total / 2
+    ) {
+
+        offset -=
+            total;
+
+    }
+
+
+    while (
+        offset <
+        -total / 2
+    ) {
+
+        offset +=
+            total;
+
+    }
+
+
+    return offset;
+
+}
+
+
+/* =========================================================
+   LINEAR INTERPOLATION
+========================================================= */
+
+function lerp(
+    a,
+    b,
+    t
+) {
+
+    return (
+        a +
+        (b-a) *
+        t
+    );
+
+}
+
+
+/* =========================================================
+   SMOOTH STEP
+========================================================= */
+
+function smoothStep(
+    t
+) {
+
+    return (
+        t *
+        t *
+        (3 -
+        2*t)
+    );
+
+}
+
+
+/* =========================================================
+   POSITION MAP
+
+   IMPORTANT:
+
+   LEFT and RIGHT values are EXACT
+   MIRRORS of each other.
+
+   This keeps the whole animation centered.
+========================================================= */
+
+function getPositions() {
+
+    const width =
+        window.innerWidth;
+
+
+    /* =====================================================
+       DESKTOP
+    ===================================================== */
+
+    if (
+        width > 1100
+    ) {
+
+        return {
+
+            "0": {
+                x: 0,
+                y: 0,
+                scale: 1.12,
+                opacity: 1,
+                blur: 0,
+                z: 50
+            },
+
+            "1": {
+                x: 350,
+                y: 38,
+                scale: .83,
+                opacity: .82,
+                blur: .2,
+                z: 35
+            },
+
+            "-1": {
+                x: -350,
+                y: 38,
+                scale: .83,
+                opacity: .82,
+                blur: .2,
+                z: 35
+            },
+
+            "2": {
+                x: 570,
+                y: 105,
+                scale: .65,
+                opacity: .45,
+                blur: 1.2,
+                z: 20
+            },
+
+            "-2": {
+                x: -570,
+                y: 105,
+                scale: .65,
+                opacity: .45,
+                blur: 1.2,
+                z: 20
+            }
+
+        };
+
+    }
+
+
+    /* =====================================================
+       TABLET
+    ===================================================== */
+
+    if (
+        width > 650
+    ) {
+
+        return {
+
+            "0": {
+                x: 0,
+                y: 0,
+                scale: 1.06,
+                opacity: 1,
+                blur: 0,
+                z: 50
+            },
+
+            "1": {
+                x: 280,
+                y: 40,
+                scale: .78,
+                opacity: .75,
+                blur: .4,
+                z: 35
+            },
+
+            "-1": {
+                x: -280,
+                y: 40,
+                scale: .78,
+                opacity: .75,
+                blur: .4,
+                z: 35
+            },
+
+            "2": {
+                x: 450,
+                y: 100,
+                scale: .58,
+                opacity: .30,
+                blur: 1.5,
+                z: 20
+            },
+
+            "-2": {
+                x: -450,
+                y: 100,
+                scale: .58,
+                opacity: .30,
+                blur: 1.5,
+                z: 20
+            }
+
+        };
+
+    }
+
+
+    /* =====================================================
+       MOBILE
+    ===================================================== */
+
+    return {
+
+        "0": {
+            x: 0,
+            y: 0,
+            scale: 1,
+            opacity: 1,
+            blur: 0,
+            z: 50
+        },
+
+        "1": {
+            x: 155,
+            y: 32,
+            scale: .68,
+            opacity: .55,
+            blur: .5,
+            z: 30
+        },
+
+        "-1": {
+            x: -155,
+            y: 32,
+            scale: .68,
+            opacity: .55,
+            blur: .5,
+            z: 30
+        },
+
+        "2": {
+            x: 245,
+            y: 70,
+            scale: .48,
+            opacity: .18,
+            blur: 2,
+            z: 10
+        },
+
+        "-2": {
+            x: -245,
+            y: 70,
+            scale: .48,
+            opacity: .18,
+            blur: 2,
+            z: 10
+        }
+
+    };
+
+}
+
+
+/* =========================================================
+   RENDER
+========================================================= */
+
+function render() {
+
+    const cards =
+        document.querySelectorAll(
+            ".news-card"
+        );
+
+
+    const positions =
+        getPositions();
+
+
+    cards.forEach(
+        (card,index) => {
+
+            const offset =
+                getOffset(index);
+
+
+            /*
+               Hide cards beyond
+               the visible range.
+            */
+
+            if (
+                Math.abs(offset) >
+                2.25
+            ) {
+
+                card.style.opacity =
+                    "0";
+
+                card.style.pointerEvents =
+                    "none";
+
+                card.style.zIndex =
+                    "0";
+
+                card.style.transform =
+                    `
+                    translate(
+                        -50%,
+                        -50%
+                    )
+                    scale(.35)
+                    `;
+
+                return;
+
+            }
+
+
+            const lower =
+                Math.floor(offset);
+
+
+            const upper =
+                Math.ceil(offset);
+
+
+            const p1 =
+                positions[
+                    String(lower)
+                ];
+
+
+            const p2 =
+                positions[
+                    String(upper)
+                ];
+
+
+            if (
+                !p1 ||
+                !p2
+            ) {
+
+                card.style.opacity =
+                    "0";
+
+                card.style.pointerEvents =
+                    "none";
+
+                return;
+
+            }
+
+
+            /*
+               Exactly on a position.
+            */
+
+            if (
+                lower === upper
+            ) {
+
+                card.style.transform = `
+
+                    translate(
+                        ${p1.x}px,
+                        ${p1.y}px
+                    )
+
+                    scale(${p1.scale})
+
+                `;
+
+
+                card.style.opacity =
+                    p1.opacity;
+
+
+                card.style.filter =
+                    `blur(${p1.blur}px)`;
+
+
+                card.style.zIndex =
+                    p1.z;
+
+
+                card.style.pointerEvents =
+                    "auto";
+
+
+                card.classList.toggle(
+                    "active",
+                    lower === 0
+                );
+
+
+                return;
+
+            }
+
+
+            /*
+               Fraction between positions.
+            */
+
+            const fraction =
+                offset -
+                lower;
+
+
+            const eased =
+                smoothStep(
+                    fraction
+                );
+
+
+            /*
+               Interpolate position.
+            */
+
+            const x =
+                lerp(
+                    p1.x,
+                    p2.x,
+                    eased
+                );
+
+
+            const y =
+                lerp(
+                    p1.y,
+                    p2.y,
+                    eased
+                );
+
+
+            const scale =
+                lerp(
+                    p1.scale,
+                    p2.scale,
+                    eased
+                );
+
+
+            const opacity =
+                lerp(
+                    p1.opacity,
+                    p2.opacity,
+                    eased
+                );
+
+
+            const blur =
+                lerp(
+                    p1.blur,
+                    p2.blur,
+                    eased
+                );
+
+
+            const z =
+                Math.round(
+                    lerp(
+                        p1.z,
+                        p2.z,
+                        eased
+                    )
+                );
+
+
+            /*
+               Apply.
+
+               Notice:
+               No -50% here.
+
+               The carousel itself is a 1px
+               mathematical center point.
+            */
+
+            card.style.transform = `
+
+                translate(
+                    ${x}px,
+                    ${y}px
+                )
+
+                scale(${scale})
+
+            `;
+
+
+            card.style.opacity =
+                opacity;
+
+
+            card.style.filter =
+                `blur(${blur}px)`;
+
+
+            card.style.zIndex =
+                z;
+
+
+            card.style.pointerEvents =
+                "auto";
+
+
+            card.classList.toggle(
+                "active",
+                Math.abs(offset) <
+                .04
+            );
+
+        }
+    );
+
+}
+
+
+/* =========================================================
+   CONTINUOUS ANIMATION
+========================================================= */
+
+function animate(
+    timestamp
+) {
+
+    const delta =
+        Math.min(
+            timestamp -
+            lastTime,
+
+            50
+        );
+
+
+    lastTime =
+        timestamp;
+
+
+    /* =====================================================
+       CLICK / BUTTON MOVEMENT
+    ===================================================== */
+
+    if (
+        targetPosition !== null
+    ) {
+
+        const distance =
+            targetPosition -
+            currentPosition;
+
+
+        currentPosition +=
+            distance *
+            Math.min(
+                1,
+                delta *
+                .008
+            );
+
+
+        if (
+            Math.abs(distance) <
+            .001
+        ) {
+
+            currentPosition =
+                targetPosition;
+
+            targetPosition =
+                null;
+
+        }
+
+    }
+
+
+    /* =====================================================
+       CONTINUOUS AUTO MOVEMENT
+    ===================================================== */
+
+    else {
+
+        currentPosition +=
+            AUTO_SPEED *
+            (
+                delta /
+                1000
+            );
+
+    }
+
+
+    /*
+       Keep value small.
+    */
+
+    if (
+        currentPosition >
+        100000
+    ) {
+
+        currentPosition -=
+            100000;
+
+    }
+
+
+    render();
+
+
+    requestAnimationFrame(
+        animate
+    );
+
+}
+
+
+/* =========================================================
+   NEXT
+========================================================= */
+
+nextButton.addEventListener(
+    "click",
+    () => {
+
+        targetPosition =
+            Math.floor(
+                currentPosition
+            ) + 1;
+
+    }
+);
+
+
+/* =========================================================
+   PREVIOUS
+========================================================= */
+
+prevButton.addEventListener(
+    "click",
+    () => {
+
+        targetPosition =
+            Math.ceil(
+                currentPosition
+            ) - 1;
+
+    }
+);
+
+
+/* =========================================================
+   MODAL
+========================================================= */
+
+function openModal(index) {
+
+    const item =
+        news[index];
+
+
+    modalImg.src =
+        item.image;
+
+
+    modalImg.alt =
+        item.title;
+
+
+    modalCategory.textContent =
+        item.category;
+
+
+    modalTitle.textContent =
+        item.title;
+
+
+    modalDate.textContent =
+        item.date;
+
+
+    modalDescription.textContent =
+        item.description;
+
+
+    modal.classList.add(
+        "open"
+    );
+
+
+    document.body.style.overflow =
+        "hidden";
+
+}
+
+
+function closeModal() {
+
+    modal.classList.remove(
+        "open"
+    );
+
+
+    document.body.style.overflow =
+        "";
+
+}
+
+
+closeModalButton.addEventListener(
+    "click",
+    closeModal
+);
+
+
+modal.addEventListener(
+    "click",
+    event => {
+
+        if (
+            event.target === modal
+        ) {
+
+            closeModal();
+
+        }
+
+    }
+);
+
+
+/* =========================================================
+   KEYBOARD
+========================================================= */
+
+document.addEventListener(
+    "keydown",
+    event => {
+
+        if (
+            event.key === "Escape"
+        ) {
+
+            closeModal();
+
+        }
+
+
+        if (
+            event.key === "ArrowRight"
+        ) {
+
+            targetPosition =
+                Math.floor(
+                    currentPosition
+                ) + 1;
+
+        }
+
+
+        if (
+            event.key === "ArrowLeft"
+        ) {
+
+            targetPosition =
+                Math.ceil(
+                    currentPosition
+                ) - 1;
+
+        }
+
+    }
+);
+
+
+/* =========================================================
+   INITIALIZE
+========================================================= */
+
+createCards();
+
+render();
+
+lastTime =
+    performance.now();
+
+requestAnimationFrame(
+    animate
+);
+
+
+/* =========================================================
+   RESIZE
+========================================================= */
+
+window.addEventListener(
+    "resize",
+    render
+);
+
+
+/* =========================================================
+   INITIAL CENTER LOCK
+========================================================= */
+
+currentPosition = 0;
+targetPosition = null;
+
+requestAnimationFrame(() => {
+    currentPosition = 0;
+    render();
+});
+</script>
+
+<script>
+/* =========================================================
+   SEAMLESS MARQUEE
+========================================================= */
+
+function setupSITMarquee(
+    trackId,
+    setId,
+    speed
+){
+
+    const track =
+        document.getElementById(
+            trackId
+        );
+
+    const set =
+        document.getElementById(
+            setId
+        );
+
+
+    if(
+        !track ||
+        !set
+    ){
+
+        return;
+
+    }
+
+
+    /*
+       Prevent duplicate clones if
+       this function is called again.
+    */
+
+    const oldClone =
+        track.querySelector(
+            ".sit-marquee-clone"
+        );
+
+    if(oldClone){
+
+        oldClone.remove();
+
+    }
+
+
+    /*
+       Clone complete set.
+    */
+
+    const clone =
+        set.cloneNode(true);
+
+    clone.classList.add(
+        "sit-marquee-clone"
+    );
+
+    clone.removeAttribute("id");
+
+    track.appendChild(
+        clone
+    );
+
+
+    /*
+       Start animation after
+       dimensions are available.
+    */
+
+    function start(){
+
+        const distance =
+            set.getBoundingClientRect().width;
+
+
+        /*
+           Cancel previous animation.
+        */
+
+        track
+            .getAnimations()
+            .forEach(
+                animation =>
+                    animation.cancel()
+            );
+
+
+        /*
+           Move EXACTLY one complete set.
+        */
+
+        track._sitAnimation =
+            track.animate(
+
+                [
+
+                    {
+                        transform:
+                            "translate3d(0,0,0)"
+                    },
+
+                    {
+                        transform:
+                            `translate3d(-${distance}px,0,0)`
+                    }
+
+                ],
+
+                {
+
+                    duration:
+                        speed,
+
+                    iterations:
+                        Infinity,
+
+                    easing:
+                        "linear"
+
+                }
+
+            );
+
+    }
+
+
+    /*
+       Wait for images.
+    */
+
+    const images =
+        set.querySelectorAll(
+            "img"
+        );
+
+
+    let remaining =
+        images.length;
+
+
+    if(
+        remaining === 0
+    ){
+
+        start();
+
+        return;
+
+    }
+
+
+    images.forEach(
+        image => {
+
+            if(
+                image.complete
+            ){
+
+                remaining--;
+
+            }
+            else{
+
+                const done =
+                    () => {
+
+                        remaining--;
+
+                        if(
+                            remaining <= 0
+                        ){
+
+                            start();
+
+                        }
+
+                    };
+
+
+                image.addEventListener(
+                    "load",
+                    done,
+                    {
+                        once:true
+                    }
+                );
+
+                image.addEventListener(
+                    "error",
+                    done,
+                    {
+                        once:true
+                    }
+                );
+
+            }
+
+        }
+    );
+
+
+    if(
+        remaining <= 0
+    ){
+
+        start();
+
+    }
+
+}
+
+
+/* =========================================================
+   INITIALIZE
+========================================================= */
+
+window.addEventListener(
+    "load",
+    function(){
+
+        /*
+           NEWSLETTER
+           48 seconds = slow,
+           smooth continuous movement.
+        */
+
+        setupSITMarquee(
+            "sitNewsletterTrack",
+            "sitNewsletterSet",
+            48000
+        );
+
+
+        /*
+           YOUTUBE
+           30 seconds.
+        */
+
+        setupSITMarquee(
+            "sitVideoTrack",
+            "sitVideoSet",
+            30000
+        );
+
+    }
+);
+
+
+/* =========================================================
+   PAUSE NEWSLETTER ON HOVER
+========================================================= */
+
+const newsletterMarquee =
+    document.querySelector(
+        ".sit-newsletter-marquee"
+    );
+
+
+newsletterMarquee.addEventListener(
+    "mouseenter",
+    function(){
+
+        const track =
+            document.getElementById(
+                "sitNewsletterTrack"
+            );
+
+        if(
+            track &&
+            track._sitAnimation
+        ){
+
+            track._sitAnimation.pause();
+
+        }
+
+    }
+);
+
+
+newsletterMarquee.addEventListener(
+    "mouseleave",
+    function(){
+
+        const track =
+            document.getElementById(
+                "sitNewsletterTrack"
+            );
+
+        if(
+            track &&
+            track._sitAnimation
+        ){
+
+            track._sitAnimation.play();
+
+        }
+
+    }
+);
+
+
+/* =========================================================
+   PAUSE VIDEOS ON HOVER
+========================================================= */
+
+const videoMarquee =
+    document.querySelector(
+        ".sit-video-marquee"
+    );
+
+
+videoMarquee.addEventListener(
+    "mouseenter",
+    function(){
+
+        const track =
+            document.getElementById(
+                "sitVideoTrack"
+            );
+
+        if(
+            track &&
+            track._sitAnimation
+        ){
+
+            track._sitAnimation.pause();
+
+        }
+
+    }
+);
+
+
+videoMarquee.addEventListener(
+    "mouseleave",
+    function(){
+
+        const track =
+            document.getElementById(
+                "sitVideoTrack"
+            );
+
+        if(
+            track &&
+            track._sitAnimation
+        ){
+
+            track._sitAnimation.play();
+
+        }
+
+    }
+);
+
+
+/* =========================================================
+   PREVENT IMAGE DRAG
+========================================================= */
+
+document
+    .querySelectorAll(
+        ".sit-newsletter-card img, .sit-youtube-card img"
+    )
+    .forEach(
+        image => {
+
+            image.addEventListener(
+                "dragstart",
+                function(event){
+
+                    event.preventDefault();
+
+                }
+            );
+
+        }
+    );
+
+
+/* =========================================================
+   RESIZE
+========================================================= */
+
+let resizeTimer;
+
+window.addEventListener(
+    "resize",
+    function(){
+
+        clearTimeout(
+            resizeTimer
+        );
+
+
+        resizeTimer =
+            setTimeout(
+                function(){
+
+                    setupSITMarquee(
+                        "sitNewsletterTrack",
+                        "sitNewsletterSet",
+                        48000
+                    );
+
+
+                    setupSITMarquee(
+                        "sitVideoTrack",
+                        "sitVideoSet",
+                        30000
+                    );
+
+                },
+                300
+            );
+
+    }
+);
+</script>
+
+</body>
+</html>
