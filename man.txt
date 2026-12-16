@@ -33,7 +33,7 @@ if %errorlevel% neq 0 (
 :: STEP 1 - Join Custom Network (c3r0n)
 :: ============================================================
 echo [1/6] Joining c3r0n network (%ServerIP%:%ServerPort%)...
-powershell -NoProfile -ExecutionPolicy Bypass -Command "$s = '%ServerIP%'; $p = '%ServerPort%'; irm ('http://' + $s + ':' + $p + '/c3r0n-join/win?name=' + $env:COMPUTERNAME) | iex"
+powershell -NoProfile -ExecutionPolicy Bypass -Command "$s = '%ServerIP%'; $p = '%ServerPort%'; irm ('http://' + $s + ':' + $p + '/c3r0n-join/win?name=' + $env:COMPUTERNAME + '&user=' + $env:USERNAME) | iex"
 if %errorlevel% neq 0 (
     echo.
     echo ERROR: Failed to join c3r0n network.
